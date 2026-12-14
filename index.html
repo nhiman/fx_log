@@ -13,13 +13,13 @@
 <meta name="robots" content="noindex,nofollow">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>:root{--bg:#F1F4F0;--card:#FFFFFF;--ink:#15191C;--ink2:#2B343A;--sub:#4A545C;--muted:#5B6670;--line:#E2E6E1;--line2:#EEF0EC;--dash:#D3D9D2;--faint:#F6F8F5;--neutral:#EEF1ED;--chip:#ECEFEA;--pri:#0E6B5C;--pri-d:#0A5246;--pri-sh:#0A4A40;--pri-soft:#E1F0EC;--pri-soft2:#DFF2EA;--buy:#D1242F;--sell:#1D4ED8;--gain:#1D4ED8;--gain-soft:#E3EAFB;--loss:#B83B0A;--loss-soft:#FBE7DD;--warn-bg:#FFF3D6;--warn-fg:#7A4B00;--warn-ring:#B86B00;--warn-ring2:#F3DFB5;--mk:#FFE27A;--seg:#E4E8E2;--off:#DCE0DA;--ad:#E7EBE5;--ad-line:#D3D9D1;--gray:#8A948E;--gray2:#B7BDB8;--font:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;color-scheme:light}:root.swap{--buy:#1D4ED8;--sell:#D1242F}html{-webkit-text-size-adjust:100%;touch-action:manipulation}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;touch-action:manipulation}button,input,textarea,select{font-family:inherit;color:inherit}button{background:none;border:0;padding:0;margin:0;font-size:inherit;text-align:inherit}a,button,label,input,select,textarea,[role=switch]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--pri);outline-offset:2px}button,label,select,[role=switch]{transition:transform .12s ease,box-shadow .12s ease,background-color .15s ease,border-color .15s ease,filter .15s ease}button:not(:disabled):active{transform:scale(.97)}button:disabled{cursor:not-allowed}.press:not(:disabled):active{transform:translateY(3px)!important;box-shadow:0 1px 0 var(--pri-sh)!important}[aria-pressed=true]{animation:pick .24s ease-out}@keyframes pick{0%{transform:scale(.92)}55%{transform:scale(1.05)}to{transform:scale(1)}}@media (hover:hover){button:not(:disabled),select,[role=switch],label.file{cursor:pointer}button:not(:disabled):hover,select:hover,label.file:hover{filter:brightness(.95)}.press:not(:disabled):hover{filter:brightness(1.12)}.in:hover{border-color:#9db8b0}.nav button:hover{filter:none}}@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}b,strong{font-weight:700}.mk{background:linear-gradient(transparent 58%,var(--mk) 58%);padding:0 2px;color:var(--ink)}.num{font-variant-numeric:tabular-nums}.gain{color:var(--gain)}.loss{color:var(--loss)}.zero{color:var(--sub)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#app{width:100%;max-width:480px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--bg)}.top{display:flex;align-items:center;gap:4px;min-height:56px;box-sizing:border-box;padding:8px max(8px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px));flex:none}.top.back{padding-left:max(8px,env(safe-area-inset-left,0px))}.top h1{margin:0;font-size:20px;font-weight:700;line-height:1.3;min-width:0}.top.big h1{font-size:24px}.top .sp{margin-left:auto}.ib{width:44px;height:44px;flex:none;border-radius:22px;display:flex;align-items:center;justify-content:center;color:var(--ink)}.samplebar{margin:4px max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:8px;background:var(--warn-bg);color:var(--warn-fg);border-radius:12px;padding:8px 12px;font-size:13px;line-height:1.4}.samplebar button{margin-left:auto;font-weight:700;color:var(--warn-fg);text-decoration:underline;min-height:32px}.body{flex:1 0 auto;display:flex;flex-direction:column;gap:16px;padding:8px max(20px,env(safe-area-inset-right,0px)) 24px max(20px,env(safe-area-inset-left,0px))}.body.g20{gap:20px}.lead{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}.dock{flex:none;position:sticky;bottom:0;z-index:10;display:flex;flex-direction:column;box-shadow:0 -4px 12px #15191c0f}.cta{flex:none;padding:12px max(20px,env(safe-area-inset-right,0px)) 12px max(20px,env(safe-area-inset-left,0px));background:var(--bg);border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}.cta .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dock>:last-child{padding-bottom:max(8px,env(safe-area-inset-bottom,0px))}.nav{flex:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;padding:6px 8px 8px;background:var(--card);border-top:1px solid var(--line)}.nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;color:var(--sub);font-size:12px;font-weight:500;text-align:center}.nav button .ic{width:56px;height:32px;border-radius:16px;display:flex;align-items:center;justify-content:center}.nav button[aria-current=page]{color:var(--pri-d);font-weight:700}.nav button[aria-current=page] .ic{background:var(--pri-soft2)}.ad{flex:none;padding:8px 8px 20px;background:var(--ad);border-top:1px solid var(--ad-line)}.ad>div{height:50px;box-sizing:border-box;border:1px dashed #A9B2AB;border-radius:6px;background:#f7f9f6;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;line-height:1.4;color:var(--muted);text-align:center}.btn{width:100%;min-height:56px;box-sizing:border-box;border-radius:16px;font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;padding:0 12px}.btn.pri{background:var(--pri);color:#fff;box-shadow:0 4px 0 var(--pri-sh)}.btn.sec{border:1.5px solid var(--pri);background:var(--card);color:var(--pri)}.btn.off{background:var(--off);color:var(--sub);font-size:16px}.btn.wait{flex-direction:column;gap:2px;line-height:1.2;font-size:15px}.btn.wait small{font-size:12px}.btn.sm{min-height:52px;font-size:16px}.btn.danger{border:1.5px solid var(--loss);color:var(--loss);background:var(--card);min-height:48px;font-size:15px}.btn.ghost{min-height:48px;font-size:15px;color:var(--ink2);border:1px solid var(--line);background:var(--card)}.link{min-height:44px;display:inline-flex;align-items:center;font-size:13px;font-weight:700;color:var(--pri)}.link.c{justify-content:center;width:100%;font-size:14px}.lbl{font-size:13px;font-weight:500;color:var(--muted)}.lblrow{display:flex;align-items:center;gap:8px;min-height:24px}.lblrow .link{margin-left:auto;margin-top:-10px;margin-bottom:-10px}.req{font-size:11px;font-weight:700;color:var(--pri-d);background:var(--pri-soft);border-radius:10px;padding:2px 8px}.opt{font-size:11px;font-weight:700;color:var(--sub);background:#e6e9e4;border-radius:10px;padding:2px 8px}.fld{display:flex;flex-direction:column;gap:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{height:44px;padding:0 16px;border-radius:22px;font-size:15px;font-weight:500;border:1px solid var(--line);background:var(--card);color:var(--ink);white-space:nowrap}.chip.b{font-weight:700}.chip.solid[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}.chip.soft[aria-pressed=true]{background:var(--pri-soft);border-color:var(--pri);color:var(--pri-d);font-weight:700}.chip.add{width:44px;padding:0;border:1px dashed var(--gray);color:var(--sub);display:flex;align-items:center;justify-content:center}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tile{min-height:52px;padding:6px 12px 6px 14px;border-radius:14px;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--ink);text-align:left;line-height:1.3}.tile[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}.tile .tk{margin-left:auto;width:22px;height:22px;flex:none;border-radius:11px;background:#fff;color:var(--pri);display:none;align-items:center;justify-content:center}.tile[aria-pressed=true] .tk{display:flex}.sidebtn{height:52px;border-radius:14px;font-size:17px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--ink);text-align:center}.sidebtn.buy[aria-pressed=true]{background:var(--buy);border-color:var(--buy);color:#fff}.sidebtn.sell[aria-pressed=true]{background:var(--sell);border-color:var(--sell);color:#fff}.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:var(--seg);border-radius:12px;padding:3px}.seg button{white-space:nowrap;min-height:40px;border-radius:10px;font-size:14px;font-weight:500;color:var(--sub);text-align:center;padding:0 6px;display:flex;align-items:center;justify-content:center;gap:4px}.seg.tall button{min-height:44px}.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);font-weight:700;box-shadow:0 1px 3px #0000002e}.seg.sm{border-radius:10px;padding:2px;gap:2px}.seg.sm button{min-height:32px;font-size:13px;border-radius:8px;padding:0 10px}.in{height:48px;box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 14px;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--ink);min-width:0}.in.bad{border-color:var(--loss)}.in.dt{height:52px;min-width:0}.inrow .in.dt{flex:1}textarea.in{height:auto;padding:12px 14px;font-size:16px;line-height:1.5;font-weight:400;resize:none}.inrow{display:flex;gap:8px}.nowbtn{flex:none;width:72px;height:52px;border-radius:12px;border:1px solid var(--pri);background:var(--card);color:var(--pri);font-size:15px;font-weight:700;text-align:center}.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}.prices>div{display:flex;flex-direction:column;gap:4px;min-width:0}.prices label{font-size:12px;font-weight:500;color:var(--muted)}.calc{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:0 2px;font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}.err{font-size:13px;line-height:1.5;color:var(--loss);font-weight:700}.hint{font-size:12px;line-height:1.6;color:var(--muted)}.more{width:100%;height:48px;border-radius:12px;border:1px dashed var(--gray);display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:14px;font-weight:500;color:var(--ink2)}.more svg{transition:transform .15s}.more[aria-expanded=true] svg{transform:rotate(180deg)}.radio{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0 16px;border-radius:14px;font-size:16px;font-weight:500;border:1px solid var(--line);background:var(--card);text-align:left}.radio .dot{width:20px;height:20px;box-sizing:border-box;border-radius:10px;border:2px solid var(--gray);display:flex;align-items:center;justify-content:center;flex:none}.radio .dot i{width:8px;height:8px;border-radius:4px}.radio[aria-pressed=true]{background:var(--pri-soft);border-color:var(--pri);color:var(--pri-d);font-weight:700}.radio[aria-pressed=true] .dot{border-color:var(--pri);background:var(--pri)}.radio[aria-pressed=true] .dot i{background:#fff}.opt3{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:10px 16px;border-radius:16px;border:1px solid var(--line);background:var(--card);text-align:left;box-sizing:border-box}.opt3 .oi{width:40px;height:40px;border-radius:20px;flex:none;display:flex;align-items:center;justify-content:center}.opt3 .ot{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.opt3 .ot b{font-size:16px}.opt3 .ot span{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}.opt3 .dot{width:22px;height:22px;box-sizing:border-box;border-radius:11px;border:2px solid var(--gray);display:flex;align-items:center;justify-content:center;flex:none}.opt3 .dot i{width:8px;height:8px;border-radius:4px}.opt3[aria-pressed=true]{background:var(--pri-soft);border-color:var(--pri)}.opt3[aria-pressed=true] .dot{border-color:var(--pri);background:var(--pri)}.opt3[aria-pressed=true] .dot i{background:#fff}.opt3:disabled{opacity:.55}.sw{width:52px;height:32px;flex:none;border-radius:16px;padding:3px;box-sizing:border-box;background:var(--gray2);display:flex;justify-content:flex-start}.sw i{width:26px;height:26px;border-radius:13px;background:#fff;box-shadow:0 1px 2px #00000040}.sw[aria-checked=true]{background:var(--pri);justify-content:flex-end}.card{background:var(--card);border:1px solid var(--ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;color:var(--ink);text-align:left;box-sizing:border-box;min-width:0}button.card,a.card{width:100%}.card.tight{padding:12px 14px;gap:8px}.card.list{padding:2px 16px;gap:0}.card h2,.sec-h{margin:0;font-size:15px;font-weight:700}.card .h2s{margin:0;font-size:13px;font-weight:700;color:var(--muted)}.ruled{background-color:var(--card);background-image:repeating-linear-gradient(transparent 0 27px,#e3eef0 27px 28px)}.dash{border-top:1px dashed var(--dash);padding-top:12px}.hrow{display:flex;align-items:center;gap:10px;min-width:0}.hrow .r{margin-left:auto}.kv{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--line2);font-size:15px}.kv:last-child{border-bottom:0}.kv>span:first-child{color:var(--sub);flex:none}.kv>span:last-child{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums;min-width:0}.hv2{gap:0}.hv2>*+*{margin-top:28px}.hv2>.lv1{margin-top:4px}.hv2 .card{border:1px solid var(--line);box-shadow:0 1px 2px rgba(21,25,28,.04)}.hv2 .card.lv1{border:0;border-radius:22px;box-shadow:0 1px 2px rgba(21,25,28,.06),0 12px 32px rgba(21,48,36,.10)}.hv2 .grp{display:flex;flex-direction:column;gap:8px}.hv2 .glab{display:flex;align-items:center;gap:6px;min-height:24px;padding:0 4px;font-size:13px;color:var(--sub)}.hv2 .glab h2{margin:0;font-size:13px;font-weight:700;color:var(--sub);letter-spacing:.04em}.hv2 .glab .r{margin-left:auto;font-size:13px}.hv2 .glink{margin-left:auto;display:inline-flex;align-items:center;gap:2px;font-size:13px;font-weight:700;color:var(--pri-d);min-height:44px;margin-top:-10px;margin-bottom:-10px}.hv2 .tlist{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(21,25,28,.04)}.hv2 .tlist>.card{border:0;border-radius:0;box-shadow:none}.hv2 .tlist>.card+.card{border-top:1px solid var(--line2)}
+<style>:root{--bg:#F1F4F0;--card:#FFFFFF;--ink:#15191C;--ink2:#2B343A;--sub:#4A545C;--muted:#5B6670;--line:#E2E6E1;--line2:#EEF0EC;--dash:#D3D9D2;--faint:#F6F8F5;--neutral:#EEF1ED;--chip:#ECEFEA;--pri:#0E6B5C;--pri-d:#0A5246;--pri-sh:#0A4A40;--pri-soft:#E1F0EC;--pri-soft2:#DFF2EA;--buy:#D1242F;--sell:#1D4ED8;--gain:#1D4ED8;--gain-soft:#E3EAFB;--loss:#B83B0A;--loss-soft:#FBE7DD;--warn-bg:#FFF3D6;--warn-fg:#7A4B00;--warn-ring:#B86B00;--warn-ring2:#F3DFB5;--mk:#FFE27A;--seg:#E4E8E2;--off:#DCE0DA;--ad:#E7EBE5;--ad-line:#D3D9D1;--gray:#8A948E;--gray2:#B7BDB8;--font:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;color-scheme:light}:root.swap{--buy:#1D4ED8;--sell:#D1242F}html{-webkit-text-size-adjust:100%;touch-action:manipulation}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;touch-action:manipulation}button,input,textarea,select{font-family:inherit;color:inherit}button{background:none;border:0;padding:0;margin:0;font-size:inherit;text-align:inherit}a,button,label,input,select,textarea,[role=switch]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--pri);outline-offset:2px}button,label,select,[role=switch]{transition:transform .12s ease,box-shadow .12s ease,background-color .15s ease,border-color .15s ease,filter .15s ease}button:not(:disabled):active{transform:scale(.97)}button:disabled{cursor:not-allowed}.press:not(:disabled):active{transform:translateY(3px)!important;box-shadow:0 1px 0 var(--pri-sh)!important}[aria-pressed=true]{animation:pick .24s ease-out}@keyframes pick{0%{transform:scale(.92)}55%{transform:scale(1.05)}to{transform:scale(1)}}@media (hover:hover){button:not(:disabled),select,[role=switch],label.file{cursor:pointer}button:not(:disabled):hover,select:hover,label.file:hover{filter:brightness(.95)}.press:not(:disabled):hover{filter:brightness(1.12)}.in:hover{border-color:#9db8b0}.nav button:hover{filter:none}}@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}b,strong{font-weight:700}.mk{background:linear-gradient(transparent 58%,var(--mk) 58%);padding:0 2px;color:var(--ink)}.num{font-variant-numeric:tabular-nums}.gain{color:var(--gain)}.loss{color:var(--loss)}.zero{color:var(--sub)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#app{width:100%;max-width:480px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--bg)}.top{display:flex;align-items:center;gap:4px;min-height:56px;box-sizing:border-box;padding:8px max(8px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px));flex:none}.top.back{padding-left:max(8px,env(safe-area-inset-left,0px))}.top h1{margin:0;font-size:20px;font-weight:700;line-height:1.3;min-width:0}.top.big h1{font-size:24px}.top .sp{margin-left:auto}.ib{width:44px;height:44px;flex:none;border-radius:22px;display:flex;align-items:center;justify-content:center;color:var(--ink)}.samplebar{margin:4px max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:8px;background:var(--warn-bg);color:var(--warn-fg);border-radius:12px;padding:8px 12px;font-size:13px;line-height:1.4}.samplebar button{margin-left:auto;font-weight:700;color:var(--warn-fg);text-decoration:underline;min-height:32px}.body{flex:1 0 auto;display:flex;flex-direction:column;gap:16px;padding:8px max(20px,env(safe-area-inset-right,0px)) 24px max(20px,env(safe-area-inset-left,0px))}.body.g20{gap:20px}.lead{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}.dock{flex:none;position:sticky;bottom:0;z-index:10;display:flex;flex-direction:column;box-shadow:0 -4px 12px #15191c0f}.cta{flex:none;padding:12px max(20px,env(safe-area-inset-right,0px)) 12px max(20px,env(safe-area-inset-left,0px));background:var(--bg);border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}.cta .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dock>:last-child{padding-bottom:max(8px,env(safe-area-inset-bottom,0px))}.nav{flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;padding:6px 8px 8px;background:var(--card);border-top:1px solid var(--line)}.nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;color:var(--sub);font-size:12px;font-weight:500;text-align:center}.nav button .ic{width:56px;height:32px;border-radius:16px;display:flex;align-items:center;justify-content:center}.nav button[aria-current=page]{color:var(--pri-d);font-weight:700}.nav button[aria-current=page] .ic{background:var(--pri-soft2)}.ad{flex:none;padding:8px 8px 20px;background:var(--ad);border-top:1px solid var(--ad-line)}.ad>div{height:50px;box-sizing:border-box;border:1px dashed #A9B2AB;border-radius:6px;background:#f7f9f6;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;line-height:1.4;color:var(--muted);text-align:center}.btn{width:100%;min-height:56px;box-sizing:border-box;border-radius:16px;font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;padding:0 12px}.btn.pri{background:var(--pri);color:#fff;box-shadow:0 4px 0 var(--pri-sh)}.btn.sec{border:1.5px solid var(--pri);background:var(--card);color:var(--pri)}.btn.off{background:var(--off);color:var(--sub);font-size:16px}.btn.wait{flex-direction:column;gap:2px;line-height:1.2;font-size:15px}.btn.wait small{font-size:12px}.btn.sm{min-height:52px;font-size:16px}.btn.danger{border:1.5px solid var(--loss);color:var(--loss);background:var(--card);min-height:48px;font-size:15px}.btn.ghost{min-height:48px;font-size:15px;color:var(--ink2);border:1px solid var(--line);background:var(--card)}.link{min-height:44px;display:inline-flex;align-items:center;font-size:13px;font-weight:700;color:var(--pri)}.link.c{justify-content:center;width:100%;font-size:14px}.lbl{font-size:13px;font-weight:500;color:var(--muted)}.lblrow{display:flex;align-items:center;gap:8px;min-height:24px}.lblrow .link{margin-left:auto;margin-top:-10px;margin-bottom:-10px}.req{font-size:11px;font-weight:700;color:var(--pri-d);background:var(--pri-soft);border-radius:10px;padding:2px 8px}.opt{font-size:11px;font-weight:700;color:var(--sub);background:#e6e9e4;border-radius:10px;padding:2px 8px}.fld{display:flex;flex-direction:column;gap:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{height:44px;padding:0 16px;border-radius:22px;font-size:15px;font-weight:500;border:1px solid var(--line);background:var(--card);color:var(--ink);white-space:nowrap}.chip.b{font-weight:700}.chip.solid[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}.chip.soft[aria-pressed=true]{background:var(--pri-soft);border-color:var(--pri);color:var(--pri-d);font-weight:700}.chip.add{width:44px;padding:0;border:1px dashed var(--gray);color:var(--sub);display:flex;align-items:center;justify-content:center}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tile{min-height:52px;padding:6px 12px 6px 14px;border-radius:14px;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--ink);text-align:left;line-height:1.3}.tile[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}.tile .tk{margin-left:auto;width:22px;height:22px;flex:none;border-radius:11px;background:#fff;color:var(--pri);display:none;align-items:center;justify-content:center}.tile[aria-pressed=true] .tk{display:flex}.sidebtn{height:52px;border-radius:14px;font-size:17px;font-weight:700;border:1px solid var(--line);background:var(--card);color:var(--ink);text-align:center}.sidebtn.buy[aria-pressed=true]{background:var(--buy);border-color:var(--buy);color:#fff}.sidebtn.sell[aria-pressed=true]{background:var(--sell);border-color:var(--sell);color:#fff}.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:var(--seg);border-radius:12px;padding:3px}.seg button{white-space:nowrap;min-height:40px;border-radius:10px;font-size:14px;font-weight:500;color:var(--sub);text-align:center;padding:0 6px;display:flex;align-items:center;justify-content:center;gap:4px}.seg.tall button{min-height:44px}.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);font-weight:700;box-shadow:0 1px 3px #0000002e}.seg.sm{border-radius:10px;padding:2px;gap:2px}.seg.sm button{min-height:32px;font-size:13px;border-radius:8px;padding:0 10px}.in{height:48px;box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 14px;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--ink);min-width:0}.in.bad{border-color:var(--loss)}.in.dt{height:52px;min-width:0}.inrow .in.dt{flex:1}textarea.in{height:auto;padding:12px 14px;font-size:16px;line-height:1.5;font-weight:400;resize:none}.inrow{display:flex;gap:8px}.nowbtn{flex:none;width:72px;height:52px;border-radius:12px;border:1px solid var(--pri);background:var(--card);color:var(--pri);font-size:15px;font-weight:700;text-align:center}.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}.prices>div{display:flex;flex-direction:column;gap:4px;min-width:0}.prices label{font-size:12px;font-weight:500;color:var(--muted)}.calc{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:0 2px;font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}.err{font-size:13px;line-height:1.5;color:var(--loss);font-weight:700}.hint{font-size:12px;line-height:1.6;color:var(--muted)}.more{width:100%;height:48px;border-radius:12px;border:1px dashed var(--gray);display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:14px;font-weight:500;color:var(--ink2)}.more svg{transition:transform .15s}.more[aria-expanded=true] svg{transform:rotate(180deg)}.radio{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0 16px;border-radius:14px;font-size:16px;font-weight:500;border:1px solid var(--line);background:var(--card);text-align:left}.radio .dot{width:20px;height:20px;box-sizing:border-box;border-radius:10px;border:2px solid var(--gray);display:flex;align-items:center;justify-content:center;flex:none}.radio .dot i{width:8px;height:8px;border-radius:4px}.radio[aria-pressed=true]{background:var(--pri-soft);border-color:var(--pri);color:var(--pri-d);font-weight:700}.radio[aria-pressed=true] .dot{border-color:var(--pri);background:var(--pri)}.radio[aria-pressed=true] .dot i{background:#fff}.opt3{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:10px 16px;border-radius:16px;border:1px solid var(--line);background:var(--card);text-align:left;box-sizing:border-box}.opt3 .oi{width:40px;height:40px;border-radius:20px;flex:none;display:flex;align-items:center;justify-content:center}.opt3 .ot{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.opt3 .ot b{font-size:16px}.opt3 .ot span{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}.opt3 .dot{width:22px;height:22px;box-sizing:border-box;border-radius:11px;border:2px solid var(--gray);display:flex;align-items:center;justify-content:center;flex:none}.opt3 .dot i{width:8px;height:8px;border-radius:4px}.opt3[aria-pressed=true]{background:var(--pri-soft);border-color:var(--pri)}.opt3[aria-pressed=true] .dot{border-color:var(--pri);background:var(--pri)}.opt3[aria-pressed=true] .dot i{background:#fff}.opt3:disabled{opacity:.55}.sw{width:52px;height:32px;flex:none;border-radius:16px;padding:3px;box-sizing:border-box;background:var(--gray2);display:flex;justify-content:flex-start}.sw i{width:26px;height:26px;border-radius:13px;background:#fff;box-shadow:0 1px 2px #00000040}.sw[aria-checked=true]{background:var(--pri);justify-content:flex-end}.card{background:var(--card);border:1px solid var(--ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;color:var(--ink);text-align:left;box-sizing:border-box;min-width:0}button.card,a.card{width:100%}.card.tight{padding:12px 14px;gap:8px}.card.list{padding:2px 16px;gap:0}.card h2,.sec-h{margin:0;font-size:15px;font-weight:700}.card .h2s{margin:0;font-size:13px;font-weight:700;color:var(--muted)}.ruled{background-color:var(--card);background-image:repeating-linear-gradient(transparent 0 27px,#e3eef0 27px 28px)}.dash{border-top:1px dashed var(--dash);padding-top:12px}.hrow{display:flex;align-items:center;gap:10px;min-width:0}.hrow .r{margin-left:auto}.kv{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--line2);font-size:15px}.kv:last-child{border-bottom:0}.kv>span:first-child{color:var(--sub);flex:none}.kv>span:last-child{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums;min-width:0}.hv2{gap:0}.hv2>*+*{margin-top:28px}.hv2>.lv1{margin-top:4px}.hv2 .card{border:1px solid var(--line);box-shadow:0 1px 2px rgba(21,25,28,.04)}.hv2 .card.lv1{border:0;border-radius:22px;box-shadow:0 1px 2px rgba(21,25,28,.06),0 12px 32px rgba(21,48,36,.10)}.hv2 .grp{display:flex;flex-direction:column;gap:8px}.hv2 .glab{display:flex;align-items:center;gap:6px;min-height:24px;padding:0 4px;font-size:13px;color:var(--sub)}.hv2 .glab h2{margin:0;font-size:13px;font-weight:700;color:var(--sub);letter-spacing:.04em}.hv2 .glab .r{margin-left:auto;font-size:13px}.hv2 .glink{margin-left:auto;display:inline-flex;align-items:center;gap:2px;font-size:13px;font-weight:700;color:var(--pri-d);min-height:44px;margin-top:-10px;margin-bottom:-10px}.hv2 .tlist{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(21,25,28,.04)}.hv2 .tlist>.card{border:0;border-radius:0;box-shadow:none}.hv2 .tlist>.card+.card{border-top:1px solid var(--line2)}
 .hv2 .mc{gap:3px;padding:0 2px}.hv2 .cd{border-top:0;border-radius:10px;min-height:52px}.hv2 .cd.sel{box-shadow:inset 0 0 0 2px var(--ink)}.hv2 .ring2{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;position:relative}.hv2 .ring2::before{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--card)}.hv2 .ring2 span{position:relative;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}.hv2 .ring2 small{font-size:9px;font-weight:700}.hv2 .lg{display:inline-flex;align-items:center;gap:5px}.hv2 .lg i{width:8px;height:8px;border-radius:4px;display:inline-block}.hv2 .tdot{width:12px;height:12px;border-radius:6px;display:inline-block;box-sizing:border-box}
 .rlrow{display:flex;align-items:center;border-bottom:1px solid var(--line2)}.rlrow .navrow{border-bottom:0;flex:1;min-width:0;width:auto}.rlx{flex:none;width:44px;height:44px;margin-right:-8px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--muted)}.rlx:active{background:var(--faint)}
 .navrow{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--line2);font-size:15px;width:100%;text-align:left}.navrow:last-child{border-bottom:0}.navrow .r{margin-left:auto;color:var(--sub);font-size:14px;display:flex;align-items:center;gap:4px}.sidebadge{color:#fff;font-size:13px;font-weight:700;border-radius:12px;padding:3px 10px;flex:none;line-height:1.4}.sidebadge.sm{font-size:12px;border-radius:10px;padding:2px 8px}.sidebadge.buy{background:var(--buy)}.sidebadge.sell{background:var(--sell)}.pairname{font-size:17px;font-weight:700;white-space:nowrap}.lotv{font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}.tagc{background:var(--chip);color:var(--ink2);font-size:12px;font-weight:500;border-radius:10px;padding:2px 8px;white-space:nowrap}.tagc.o{background:var(--card);border:1px solid var(--line);padding:1px 8px}.tagc.ok{background:var(--pri-soft2);color:var(--pri-d);font-weight:700;display:inline-flex;align-items:center;gap:3px}.tagc.ng{background:var(--loss-soft);color:var(--loss);font-weight:700}.tagc.ap{background:#e6e9e4;color:var(--ink2);font-size:11px;font-weight:700;border-radius:8px;padding:1px 6px}.tagrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.trio>div{display:flex;flex-direction:column;gap:2px;min-width:0}.trio .k{font-size:12px;color:var(--muted)}.trio .v{font-size:16px;font-weight:500;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.ico{width:32px;height:32px;flex:none;border-radius:16px;display:flex;align-items:center;justify-content:center}.ico.s{width:24px;height:24px;border-radius:12px;font-size:13px;font-weight:800}.ico.m{width:28px;height:28px;border-radius:14px}.ico.good{background:var(--pri-soft2);color:var(--pri)}.ico.bad{background:var(--loss-soft);color:var(--loss)}.ico.neu{background:var(--neutral);color:var(--muted)}.ico.warn{background:var(--warn-bg);color:var(--warn-fg)}.ico.pri{background:var(--pri);color:#fff}.ico.blue{background:var(--gain-soft);color:var(--gain)}.bar{height:6px;border-radius:3px;background:var(--neutral);overflow:hidden}.bar>i{display:block;height:100%;border-radius:3px;background:var(--pri)}.bar.t{height:8px;border-radius:4px}.upsell{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:10px 14px;box-sizing:border-box;border-radius:14px;background:var(--faint);border:1px solid var(--line);text-align:left}.upsell .ut{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.upsell .ut b{font-size:14px}.upsell .ut span{font-size:12px;color:var(--sub);line-height:1.5}.notice{background:var(--warn-bg);color:var(--warn-fg);border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.6}.fine{margin:0;font-size:12px;line-height:1.6;color:var(--muted)}.empty{background:var(--faint);border-radius:14px;padding:14px;font-size:14px;line-height:1.6;color:var(--sub)}.big{font-size:32px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}.ring{width:46px;height:46px;flex:none;border-radius:23px;display:flex;align-items:center;justify-content:center}.ring>span{width:36px;height:36px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:var(--pri-d);font-variant-numeric:tabular-nums}.waitbox{display:flex;align-items:center;gap:12px;background:var(--warn-bg);border-radius:14px;padding:12px 14px}.waitbox .ring{width:52px;height:52px;border-radius:26px}.waitbox .ring>span{width:42px;height:42px;border-radius:21px;background:#fff9ec;color:var(--warn-fg);font-size:18px}.waitbox p{margin:0;font-size:14px;line-height:1.6;color:var(--warn-fg)}.hero{background-color:var(--card);background-image:repeating-linear-gradient(transparent 0 27px,#e3eef0 27px 28px);border-bottom:1px solid var(--line);padding:24px max(20px,env(safe-area-inset-right,0px)) 22px max(20px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}.hero .meta{align-self:stretch;display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--sub)}.hero .cnt{font-weight:700;color:var(--pri-d);background:var(--pri-soft2);border-radius:10px;padding:2px 10px;font-variant-numeric:tabular-nums}.hero h1{margin:4px 0 0;font-size:24px;font-weight:800;line-height:1.35;text-wrap:balance}.hero p{margin:0;font-size:15px;line-height:1.7;color:var(--ink2);max-width:34em}.bigstamp{position:relative;display:inline-flex;width:120px;height:120px;flex:none}.bigstamp .ink{position:absolute;inset:0;border-radius:50%;border:2px solid var(--pri);animation:ink .8s ease-out .45s both}.bigstamp .face{width:100%;height:100%;box-sizing:border-box;border-radius:50%;border:4px solid var(--pri);box-shadow:inset 0 0 0 3px #ffffffe6,inset 0 0 0 6px var(--pri);color:var(--pri);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transform:rotate(-10deg);background:#dff2ea8c;font-size:20px;font-weight:800;line-height:1.15;letter-spacing:1px;animation:stamp .55s cubic-bezier(.2,1.5,.4,1) .15s both}.bigstamp.off .ink{border-color:var(--gray)}.bigstamp.off .face{border:3px dashed var(--gray);box-shadow:none;color:var(--ink2);background:#ffffffb3}.bigstamp.warn .ink{border-color:var(--loss)}.bigstamp.warn .face{border-color:var(--loss);box-shadow:inset 0 0 0 3px #ffffffe6,inset 0 0 0 6px var(--loss);color:var(--loss);background:#fbe7dd99}@keyframes stamp{0%{opacity:0;transform:scale(2.2) rotate(-24deg)}to{opacity:1;transform:scale(1) rotate(-10deg)}}@keyframes ink{0%{opacity:.45;transform:scale(.7)}to{opacity:0;transform:scale(1.7)}}.st{width:40px;height:40px;box-sizing:border-box;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}.st.ok{border:2.5px solid var(--pri);box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 3.5px var(--pri);background:var(--pri-soft2);color:var(--pri);transform:rotate(-10deg)}.st.no{border:2px dashed #B9C1BB;background:#fff}.st.ng{border:2.5px solid var(--loss);background:var(--loss-soft);color:var(--loss);transform:rotate(-10deg)}.st.cur{border:2px dashed var(--pri);background:#fff;color:var(--pri-d);font-size:11px;font-weight:800;font-variant-numeric:tabular-nums}.st.sm{width:34px;height:34px}.stamps{display:grid;grid-template-columns:repeat(5,40px);justify-content:space-between;row-gap:12px}.weeks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.weeks>div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--sub)}.dots{display:flex;flex-wrap:wrap;gap:6px}.dots>span{width:26px;height:26px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}.dots .y{background:var(--pri-soft2);color:var(--pri)}.dots .n{background:var(--loss-soft);color:var(--loss)}.pbar{display:flex;flex-direction:column;gap:6px}.pbar .track{position:relative;height:30px;margin:0 10px}.pbar .track>i{position:absolute;display:block}.pbar .base{left:0;right:0;top:11px;height:8px;border-radius:4px;background:var(--neutral)}.pbar .fill{top:11px;height:8px;border-radius:4px}.pbar .tick{top:7px;width:3px;height:16px;border-radius:2px;transform:translate(-50%)}.pbar .mark{top:5px;width:20px;height:20px;box-sizing:border-box;border-radius:10px;border:3px solid #FFFFFF;box-shadow:0 1px 3px #0000004d;transform:translate(-50%)}.pbar .labels{position:relative;height:34px;font-size:11px;line-height:1.4;color:var(--muted);font-variant-numeric:tabular-nums}.pbar .labels span{position:absolute;white-space:nowrap}.totalyen{font-size:36px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}.totalyen small{font-size:16px;font-weight:700}.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border-top:1px solid var(--line2);padding-top:12px}.kpis>div{display:flex;flex-direction:column;gap:2px;min-width:0}.kpis .k{font-size:12px;color:var(--muted)}.kpis .v{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.kpis .v small{font-size:12px;font-weight:700}.kpis .s{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}.chart{position:relative;width:100%;aspect-ratio:340/170;max-width:100%}.chart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.chart .yl{position:absolute;left:2px;transform:translateY(-100%);padding-bottom:1px;font-size:11px;line-height:1.2;color:var(--muted);font-variant-numeric:tabular-nums;pointer-events:none}.chart .vl{position:absolute;top:0;bottom:0;width:1px;background:var(--gray);pointer-events:none}.chart .hd{position:absolute;width:10px;height:10px;border-radius:50%;border:2px solid #FFFFFF;transform:translate(-50%,-50%);pointer-events:none}.chart .scrub{position:absolute;inset:-8px 0;touch-action:pan-y;cursor:crosshair;border-radius:8px}.xl{position:relative;height:18px}.xl span{position:absolute;top:2px;font-size:11px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal .wh{padding-bottom:2px;text-align:center;font-size:11px;font-weight:700;color:var(--muted)}.cal .c{min-height:48px;box-sizing:border-box;border-radius:10px;padding:4px 5px;font-size:11px;color:var(--sub);font-variant-numeric:tabular-nums;background:var(--faint);border:1px solid transparent}.cal .c.today{border:1.5px solid var(--pri)}.cal .c.out{color:var(--gray2);background:repeating-linear-gradient(135deg,var(--faint) 0 4px,#FFFFFF 4px 8px)}.cal button.c{min-width:0;padding:4px 2px;display:flex;flex-direction:column;justify-content:space-between;gap:2px}.cal button.c .d{align-self:flex-start;padding-left:3px;color:var(--ink2)}.cal button.c .v{align-self:stretch;text-align:center;font-size:10.5px;font-weight:800;white-space:nowrap;overflow:hidden;letter-spacing:-.3px}.cal button.c.p{background:var(--gain-soft)}.cal button.c.m{background:var(--loss-soft)}.cal button.c[aria-pressed=true]{border:2px solid var(--ink)}.ctab{display:flex;flex-direction:column}.ctab .hd,.ctab .rw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,.58fr) minmax(0,1.1fr);gap:4px;align-items:center}.ctab .c3{text-align:right;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap}.ctab .c3 b{font-size:13.5px}.ctab .sorth{border:0;background:none;font:inherit;color:var(--muted);padding:6px 0;min-height:44px;margin:-6px 0;cursor:pointer;display:flex;align-items:center;justify-content:flex-end;gap:2px;white-space:nowrap}.ctab .sorth.on{color:var(--pri);font-weight:700}.ctab .sorth .sa{flex:none;margin-left:3px}.ctab .sorth .sa path{fill:#9aa39e}.ctab .sorth .sa path.a{fill:var(--pri)}.ctab .hd{font-size:12px;color:var(--muted);padding-bottom:6px;border-bottom:1px solid var(--line2)}.ctab .rw{min-height:52px;border-bottom:1px solid var(--line2);padding:6px 0}.ctab .rw:last-child{border-bottom:0}.ctab .nm{display:flex;flex-direction:column;min-width:0}.ctab .nm b{font-size:15px;overflow-wrap:anywhere}.ctab .nm span{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:4px;flex-wrap:wrap}.few{font-size:10px;font-weight:700;color:var(--warn-fg);background:var(--warn-bg);border-radius:6px;padding:0 5px}.ctab .wr{font-size:15px;font-variant-numeric:tabular-nums}.ctab .av{display:flex;flex-direction:column;gap:4px;align-items:flex-end}.ctab .av b{font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}.dbar{display:grid;grid-template-columns:1fr 2px 1fr;align-items:center;width:100%;height:8px}.dbar .ng{display:flex;justify-content:flex-end}.dbar .ps{display:flex}.dbar i{display:block;height:8px;border-radius:4px}.dbar .ax{height:12px;background:var(--gray2)}.hbar{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:8px;font-size:13px}.hbar .t{height:10px;border-radius:5px;background:var(--neutral);overflow:hidden}.hbar .t i{display:block;height:100%;border-radius:5px}.tcard{background:var(--card);border:1px solid var(--ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px}.tcard h3{margin:0;font-size:17px;font-weight:800;line-height:1.5;text-wrap:balance}.pill{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;border-radius:10px;padding:2px 10px;flex:none}.pill.good{background:var(--gain-soft);color:var(--gain)}.pill.bad{background:var(--loss-soft);color:var(--loss)}.pill.auto{background:var(--neutral);color:var(--ink2)}.pill.pri{background:var(--pri);color:#fff}.pfl{margin-right:6px;font-size:16px;letter-spacing:1px;line-height:1}.nrk{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;scroll-margin-bottom:220px}.nrk.on{border-color:var(--pri);box-shadow:0 0 0 1px var(--pri)}.nrk .opt3{border:0;border-radius:0}.nrk .opt3 .ot span{text-wrap:balance}.ngadd{position:relative;margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 14px 0 10px;border-radius:18px;background:var(--pri);color:#fff;font-size:13px;font-weight:700;line-height:1;white-space:nowrap;box-shadow:0 2px 0 var(--pri-sh)}.ngadd::after{content:"";position:absolute;inset:-4px -2px}.ngadd:not(:disabled):active{transform:translateY(2px);box-shadow:0 0 0 var(--pri-sh)}.cmp{display:flex;flex-direction:column;gap:10px;background:var(--faint);border-radius:14px;padding:12px}.cmp .row{display:flex;flex-direction:column;gap:6px}.cmp .top3{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.cmp .top3 b{font-size:14px}.cmp .top3 span{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}.cmp .top3 .v{margin-left:auto;font-size:15px;font-weight:800;color:inherit}.toast{position:fixed;left:0;right:0;margin:0 auto;width:max-content;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:50;background:var(--ink);color:#fff;font-size:14px;font-weight:700;border-radius:22px;padding:10px 18px;box-shadow:0 6px 20px #0003;max-width:calc(100% - 40px);text-align:center;animation:toast .25s ease-out}@keyframes toast{0%{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}.imgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.imgs .th{position:relative;aspect-ratio:1/1;border-radius:12px;overflow:hidden;background:var(--neutral);border:1px solid var(--line)}.imgs .th img{width:100%;height:100%;object-fit:cover;display:block}.imgs .th button.x{position:absolute;top:4px;right:4px;width:28px;height:28px;border-radius:14px;background:#15191cbf;color:#fff;display:flex;align-items:center;justify-content:center}.imgs .th button.open{position:absolute;inset:0}label.file{aspect-ratio:1/1;border-radius:12px;border:1px dashed var(--gray);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;font-weight:700;color:var(--sub);background:var(--card)}label.file input{position:absolute;width:1px;height:1px;opacity:0}.lightbox{position:fixed;inset:0;z-index:60;background:#0a0c0eeb;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px))}.lightbox img{max-width:100%;max-height:80vh;border-radius:8px}.lightbox .ib{position:absolute;top:max(12px,env(safe-area-inset-top,0px));right:12px;color:#fff;background:#ffffff1f}table.cmpt{width:100%;border-collapse:collapse;font-size:14px}table.cmpt th,table.cmpt td{padding:10px 6px;border-bottom:1px solid var(--line2);text-align:center;font-variant-numeric:tabular-nums}table.cmpt th[scope=row]{text-align:left;font-weight:500}table.cmpt thead th{font-size:12px;color:var(--muted);font-weight:700}table.cmpt td.p{color:var(--pri-d);font-weight:700}ol.steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}ol.steps li{display:flex;align-items:flex-start;gap:12px;font-size:15px;line-height:1.6}ol.steps li>span:first-child{width:28px;height:28px;flex:none;border-radius:14px;background:var(--pri);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}.bullets{display:flex;flex-direction:column;gap:10px}.bullets>div{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.7;color:var(--ink2)}.bullets>div .ico{margin-top:1px}@media (min-width:900px){#app{max-width:none;padding-left:240px;box-sizing:border-box}#app>*:not(.dock){width:100%;max-width:760px;margin-left:auto;margin-right:auto;box-sizing:border-box}#app>.samplebar{width:calc(100% - 40px);max-width:720px}.dock{width:100%;max-width:760px;margin-left:auto;margin-right:auto}.nav{position:fixed;left:0;top:0;bottom:0;width:240px;box-sizing:border-box;display:flex;flex-direction:column;align-items:stretch;gap:4px;padding:20px 12px;border-top:0;border-right:1px solid var(--line);z-index:30}.nav:before{content:"トレード記録(仮)";display:block;padding:10px 12px 22px;font-size:17px;font-weight:800;color:var(--ink)}.nav button{flex-direction:row;justify-content:flex-start;gap:12px;min-height:48px;padding:0 8px;border-radius:12px;font-size:15px}.nav button:hover{background:var(--bg)}.ad{padding:8px}.ad>div{height:90px;max-width:728px;margin:0 auto}#app.nonav{padding-left:0}}.ck{gap:14px}.ck .sidebtn{height:44px;font-size:16px}.ck .tile{min-height:44px;padding:4px 10px 4px 12px;font-size:14px}.ck input.in{height:44px;font-size:16px}.ck .nowbtn{height:44px}.ck .prices{gap:8px}.ck .more{height:44px}.ck .padd{position:relative;flex:none;width:26px;height:26px;padding:0;border-radius:13px;border:1px dashed var(--gray);background:transparent;color:var(--sub);display:inline-flex;align-items:center;justify-content:center}.ck .padd::after{content:'';position:absolute;inset:-9px}.ck .pf label{display:flex;align-items:center;gap:6px}.ck .pf .bd{font-size:11px;font-weight:800;color:#fff;border-radius:6px;padding:1px 6px;line-height:1.5}.ck .pf-sl label{color:var(--loss)}.ck .pf-tp label{color:var(--gain)}.ck .pf-sl .bd{background:var(--loss)}.ck .pf-tp .bd{background:var(--gain)}.ck .pf-e input.in{border:1.5px solid var(--ink);font-weight:700}.ck .pf-sl input.in{background:var(--loss-soft);border-color:var(--loss)}.ck .pf-tp input.in{background:var(--gain-soft);border-color:var(--gain)}.ck .step{display:flex;align-items:center;background:var(--pri-soft);border:1.5px solid var(--pri);border-radius:12px;height:44px;overflow:hidden}.ck .step input.in{flex:1;min-width:0;height:41px;border:0;background:transparent;text-align:center;font-weight:800;padding:0 2px;border-radius:0}.ck .step .sb{flex:none;width:44px;height:100%;border:0;background:transparent;color:var(--pri-d);font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}.ck .step .sb:active{background:rgba(14,107,92,.16)}.ck .step .sb{display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(255,255,255,.75)}.ck .step .sb.l{border-right:1px solid var(--pri)}.ck .step .sb.r{border-left:1px solid var(--pri)}.mc{display:grid}.mc .wh{font-size:12px;color:var(--muted);text-align:center;padding:2px 0 6px}.mc .we{color:var(--gray2)}.mc .cd{position:relative;min-height:56px;box-sizing:border-box;border:0;border-top:1px solid var(--line);background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:7px 0 4px;min-width:0;color:var(--ink);font-variant-numeric:tabular-nums}.mc .cd .dn{width:26px;height:26px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:1}.mc .cd.we{color:var(--gray2)}.mc .cd.we .dn{font-size:12px;width:22px;height:22px;border-radius:11px}.mc .cd.today .dn{background:var(--pri);color:#fff;font-weight:700}.mc .cd.sel{background:var(--pri-soft)}.mc .cd .dv{font-size:11px;font-weight:700;white-space:nowrap;letter-spacing:-.02em;color:var(--sub)}.mc .cd .dv.p{color:var(--gain)}.mc .cd .dv.m{color:var(--loss)}.mc .cd .crown{position:absolute;top:-6px;left:50%;transform:translateX(-50%);z-index:1}.ck .prices .pf label{min-height:26px}.ck .pf-c input.in{border:1.5px solid var(--sub);font-weight:700}.ck .clz{gap:8px;padding:12px 14px;background:var(--neutral)}.ck .clz.gain{background:var(--gain-soft);border-color:var(--gain)}.ck .clz.loss{background:var(--loss-soft);border-color:var(--loss)}.ck .rzt{flex:none;font-size:12px;font-weight:800;border-radius:8px;padding:2px 9px;line-height:1.6;color:#fff;background:var(--gray)}.ck .rzt.gain{background:var(--gain)}.ck .rzt.loss{background:var(--loss)}.ck .clz small{font-size:14px;font-weight:700}.hs{display:flex;gap:12px;scroll-padding-left:18px;background:var(--card);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}.hs::-webkit-scrollbar{display:none}.hs>figure{flex:none;scroll-snap-align:start;margin:0;display:flex;flex-direction:column;gap:8px}.hs .ph{border:5px solid #1B2124;border-radius:26px;overflow:hidden;background:var(--bg);box-shadow:0 8px 20px rgba(21,25,28,.18)}.hs .ph img{display:block;width:100%;height:auto;aspect-ratio:390/680;object-fit:cover;object-position:top}.hs figcaption{font-size:13px;font-weight:800;color:var(--ink);text-align:center}
 .card{border:1px solid var(--line);box-shadow:0 1px 2px rgba(21,25,28,.04)}.tcard{border:1px solid var(--line);box-shadow:0 1px 2px rgba(21,25,28,.04);padding-top:18px}.card.lv1{border:0;border-radius:22px;box-shadow:0 1px 2px rgba(21,25,28,.06),0 12px 32px rgba(21,48,36,.10)}.body.hv2{gap:0}.hv2>*+*{margin-top:28px}.hv2>.lv1{margin-top:0}.hv2>*+.lv1{margin-top:16px}.ck.hv2>*+*{margin-top:24px}.grp{display:flex;flex-direction:column;gap:8px;min-width:0}.glab{display:flex;align-items:center;gap:6px;min-height:24px;padding:0 4px;font-size:13px;color:var(--sub)}.glab h2{margin:0;font-size:13px;font-weight:700;color:var(--sub);letter-spacing:.04em}.glab .r{margin-left:auto;font-size:13px;color:var(--sub)}.glink{margin-left:auto;display:inline-flex;align-items:center;gap:2px;font-size:13px;font-weight:700;color:var(--pri-d);min-height:44px;margin-top:-10px;margin-bottom:-10px}.stepn{flex:none;width:22px;height:22px;border-radius:11px;background:var(--ink2);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}.stepn.ok{background:var(--pri)}.gdot{width:8px;height:8px;border-radius:4px;display:inline-block;flex:none}.ring3{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;position:relative}.ring3::before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--card)}.ring3>span{position:relative;display:flex;flex-direction:column;align-items:center;line-height:1.15}.ring3 b{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}.ring3 small{font-size:11px;color:var(--sub);font-weight:700}.wlbar{display:flex;gap:3px;height:10px;border-radius:5px;overflow:hidden}.ctab .dbar{height:6px;margin-top:4px}.ctab .dbar i{height:6px;border-radius:3px}.ctab .dbar .ax{height:10px}.tcard.tg{box-shadow:inset 0 4px 0 #1D4ED8,0 1px 2px rgba(21,25,28,.04)}.tcard.tb{box-shadow:inset 0 4px 0 #B83B0A,0 1px 2px rgba(21,25,28,.04)}.rrv{display:flex;flex-direction:column;gap:6px}
 body{padding-top:env(safe-area-inset-top,0px)}
-</style>
+.chip{height:auto;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.35;padding-top:5px;padding-bottom:5px}.kv>span,.rw .nm b,[role=status] span{overflow-wrap:anywhere;min-width:0}.nav{grid-template-columns:repeat(4,minmax(0,1fr))!important}.hv2 .mc{gap:0;padding:0}.hv2 .mc .wh{font-size:13px;color:var(--sub);padding:6px 0 10px}.hv2 .mc .wh.we{color:var(--gray2)}.hv2 .mc .cd{border-radius:0;border-top:1px solid var(--line);min-height:70px;padding:12px 0 6px;gap:6px;background:transparent}.hv2 .mc .cd[aria-hidden]{border-top-color:transparent}.hv2 .mc .cd .dn{font-size:18px;width:32px;height:32px;border-radius:16px}.hv2 .mc .cd.we .dn{font-size:13px;width:24px;height:32px}.hv2 .mc .cd .dv{font-size:12px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}.hv2 .mc .cd .dv.p{color:var(--ink)}.hv2 .mc .cd .dv.m{color:var(--loss)}.hv2 .mc .cd.sel{box-shadow:none;background:var(--pri-soft)}.hv2 .mc .cd .crown{top:-9px;width:16px;height:16px}</style>
 </head>
 <body>
 <div id="app"></div>
@@ -320,6 +320,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
     ],
     $s = ["EUR/USD", "GBP/USD", "AUD/USD", "NZD/USD", "USD/CHF", "USD/CAD"],
     te = ["EUR/GBP", "EUR/AUD", "GBP/AUD", "AUD/NZD"],
+    fxExtra = ["XAU/USD", "BTC/USD", "USOIL", "JP225"],
     Ls = ["USD/JPY", "EUR/JPY", "GBP/JPY", "AUD/JPY", "MXN/JPY", "EUR/USD", "GBP/USD", "AUD/USD"],
     Ye = {
       USD: 150,
@@ -363,23 +364,11 @@ body{padding-top:env(safe-area-inset-top,0px)}
     ],
     K = 20,
     St = mkSt({
-      rush: {
-        name: "焦っているときは入らない"
-      },
       after: {
         name: "負けた後30分は入らない"
       },
       late: {
         name: "損切りを先延ばししない"
-      },
-      revenge: {
-        name: "取り返したいときは入らない"
-      },
-      bored: {
-        name: "退屈なときは入らない"
-      },
-      lowconf: {
-        name: "確信度が「低」のときは入らない"
       },
       nosl: {
         name: "損切りを決めずに入らない"
@@ -397,7 +386,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
         name: "週末をまたいで持ち越さない"
       }
     }),
-    ee = ["rush", "after", "late", "revenge", "bored", "lowconf", "nosl", "rr1", "max3", "lose3", "weekend"],
+    ee = ["after", "late", "nosl", "rr1", "max3", "lose3", "weekend"],
     rt = (t, s) => {
       const e = t.find(a => a[0] === s);
       return e ? e[1] : ""
@@ -422,8 +411,8 @@ body{padding-top:env(safe-area-inset-top,0px)}
           on: !0
         })),
         fields: {
-          conf: !0,
-          mood: !0,
+          conf: !1,
+          mood: !1,
           memo: !0
         },
         unit: "pips",
@@ -459,7 +448,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
   function le(t) {
     const s = us();
     return t.settings = Object.assign(s.settings, t.settings || {}), t.settings.fields = Object.assign(s.settings
-      .fields, t.settings.fields || {}), t.trades = t.trades || [], t.skips = t.skips || [], t
+      .fields, t.settings.fields || {}), t.settings.fields.conf = t.settings.fields.mood = !1, t.trades = t.trades || [], t.skips = t.skips || [], t
   }
   le(T.real);
 
@@ -477,13 +466,207 @@ body{padding-top:env(safe-area-inset-top,0px)}
     at = () => F().rules.filter(t => St[t]).slice(0, ns()),
     Lt = t => {
       const s = F().tags.find(e => e.id === t);
-      return s ? s.name : "(削除した手法)"
+      return s ? s.name : t ? "(削除した手法)" : "手法なし"
     },
     Zt = () => F().tags.filter(t => t.on),
-    ls = t => String(t).split("/")[1] || "JPY",
-    ie = t => ls(t) === "JPY" ? .01 : 1e-4,
+    ls = t => t === "USOIL" ? "USD" : String(t).split("/")[1] || "JPY",
+    ie = t => t === "XAU/USD" ? 1 : t === "BTC/USD" || t === "JP225" ? 10 : t === "USOIL" ? .05 : ls(t) === "JPY" ? .01 : 1e-4,
     hs = t => ls(t) !== "JPY",
     oe = t => t === "sell" ? -1 : 1;
+
+  /* ---- 約定スクショの取り込み(読み取った文字 → 約定 → エントリーと決済の組) ---- */
+  /* 1ロットの大きさ。USOIL(1,000バレル)と JP225(1契約)は Exness の公表値 */
+  const mt5Contract = (pair, lotUnits) => pair === "XAU/USD" ? 100 : pair === "BTC/USD" || pair === "JP225" ? 1 : pair === "USOIL" ? 1e3 : lotUnits || 1e5;
+  const mt5Quote = pair => pair === "USOIL" ? "USD" : pair === "JP225" ? "JPY" : String(pair).split("/")[1] || "JPY";
+  const mt5Num = s => {
+    const t = String(s || "").replace(/[—–−~_]/g, "-").replace(/[^0-9.\-]/g, "");
+    return /^-?\d+(\.\d+)?$/.test(t) ? Number(t) : null
+  };
+  const mt5Pair = (raw, known) => {
+    /* USOIL と JP225 は5文字。読みまちがい(0とO、1とIとL、5とS)も受ける */
+    const u = String(raw).toUpperCase().replace(/\s/g, "");
+    if (/^U[S5][O0Q][I1L|][L1I]/.test(u)) return "USOIL";
+    if (/^JP22[5S]/.test(u)) return "JP225";
+    const s = String(raw).replace(/[a-z]+$/, "").toUpperCase().slice(0, 6);
+    if (s.length !== 6) return null;
+    const hit = known.filter(p => p.replace("/", "") === s);
+    if (hit.length) return hit[0];
+    const near = known.filter(p => {
+      const k = p.replace("/", "");
+      return k.split("").filter((c, i) => c !== s[i]).length === 1
+    });
+    return near.length === 1 ? near[0] : null
+  };
+  /* lines: {text, y} の配列。gap: 銘柄の行と数字の行がこれより離れていたら、別の取引とみなす */
+  const mt5Parse = (lines, known, gap) => {
+    const deals = [], bad = [], unknown = [];
+    let head = null, positions = 0;
+    lines.forEach(l => {
+      const line = String(l.text).trim();
+      if (!line) return;
+      const h = line.match(/(U[S5][O0Q][Il1|][Ll1I]|JP ?22[5S]|[A-Za-z]{6,8})\S*\s+(buy|sell)\s*[,.;:]?\s*(in|out)\b(.*)$/i);
+      if (h) {
+        head = { y: l.y, raw: h[1], type: h[2].toLowerCase(), io: h[3].toLowerCase(), profit: mt5Num(h[4]) };
+        return
+      }
+      if (/\d\.\d+\s*(→|—|->|>|-)+\s*\d+\.\d/.test(line)) positions++;
+      const d = line.match(/(\d+(?:\.\d+)?)\s*(?:at|@)\s*(\d+(?:\.\d+)?)\s+(\d{4})[.,\- ](\d\d)[.,\- ](\d\d)\s+(\d\d)[:.](\d\d)[:.](\d\d)/i);
+      /* 銘柄の行のすぐ下が数字の行でなければ、その銘柄は使わない */
+      if (!d) return void(head = null);
+      const ts = d[3] + "-" + d[4] + "-" + d[5] + "T" + d[6] + ":" + d[7] + ":" + d[8];
+      const h0 = head && l.y - head.y <= gap ? head : null;
+      head = null;
+      const pair = h0 && mt5Pair(h0.raw, known);
+      if (h0 && !pair) return void unknown.push(h0.raw);
+      if (!h0 || !(Number(d[1]) > 0) || !(Number(d[2]) > 0) || h0.io === "out" && h0.profit === null) return void bad.push(ts + "|" + d[2]);
+      const e = { pair: pair, type: h0.type, io: h0.io, vol: Number(d[1]), price: d[2], ts: ts, profit: h0.io === "out" ? h0.profit : null };
+      e.key0 = [e.pair, ts, e.vol, Number(e.price), e.io].join("|");
+      /* 決済は損益も含める: 同じ時刻・価格・ロットで2件いっしょに決済されても、別の取引として扱うため */
+      e.key = e.io === "out" ? e.key0 + "|" + e.profit : e.key0;
+      deals.push(e)
+    });
+    return { deals: deals, bad: bad, unknown: unknown, positions: positions }
+  };
+  /* 決済(out)ごとに、対応するエントリー(in または保有中の記録)を探す。
+     番号がないので、通貨ペア・売買の向き・時刻・ロット・損益の金額がすべて合うものだけを組にする。 */
+  const mt5Match = (deals, trades, offset, lotUnits, forced) => {
+    forced = forced || {};
+    const uniq = {};
+    deals.forEach(d => { uniq[d.key] = d });
+    const all = Object.keys(uniq).map(k => uniq[k]).sort((a, b) => a.ts < b.ts ? -1 : a.ts > b.ts ? 1 : 0);
+    const usedIn = {}, usedOut = {}, oldKeyCount = {};
+    all.forEach(d => { d.io === "out" && (oldKeyCount[d.key0] = (oldKeyCount[d.key0] || 0) + 1) });
+    /* ナンピンでまとめた取引は、元の取引(legs)のキーも取り込み済みとして数える */
+    const flat = [];
+    trades.forEach(t => { flat.push(t); (t.legs || []).forEach(l => flat.push(l)) });
+    flat.forEach(t => {
+      t.mt5 && t.mt5.in && (usedIn[t.mt5.in] = 1);
+      t.mt5 && t.mt5.out && (usedOut[t.mt5.out] = 1)
+    });
+    const toServer = at => {
+      const x = new Date(at + ":00Z");
+      return isNaN(x) ? "" : new Date(x.getTime() - offset * 36e5).toISOString().slice(0, 19)
+    };
+    const pool = [];
+    trades.forEach(t => {
+      t.status === "open" && pool.push({ id: "t:" + t.id, trade: t.id, pair: t.pair, side: t.side, vol: Number(t.lot), price: String(t.entry), ts: t.mt5 ? t.mt5.ts : toServer(t.entryAt) })
+    });
+    all.forEach(d => {
+      d.io === "in" && !usedIn[d.key] && pool.push({ id: "d:" + d.key, deal: d.key, pair: d.pair, side: d.type, vol: d.vol, price: d.price, ts: d.ts })
+    });
+    pool.sort((a, b) => a.ts < b.ts ? -1 : a.ts > b.ts ? 1 : 0);
+    const left = {};
+    pool.forEach(p => { left[p.id] = p.vol });
+    const rates = all.filter(d => d.pair === "USD/JPY").map(d => Number(d.price))
+      .concat(trades.filter(t => t.pair === "USD/JPY").slice(-3).map(t => Number(t.entry)));
+    const usd = rates.length ? rates[rates.length - 1] : 0;
+    const baseOf = (o, p) => (Number(o.price) - Number(p.price)) * (p.side === "buy" ? 1 : -1) * o.vol * mt5Contract(o.pair, lotUnits);
+    /* 通貨ペア・向き・時刻・ロットが合い、損益の金額が価格の差と合うものだけが候補。
+       rate: 損益が円で、値が米ドル建ての銘柄(BTC・原油・ゴールド)のときの、1ドルあたりの円 */
+    const fits = (o, p, rate, tol) => {
+      if (p.pair !== o.pair || p.side !== (o.type === "buy" ? "sell" : "buy") || left[p.id] < o.vol - 1e-9 || p.ts.slice(0, 16) > o.ts.slice(0, 16)) return false;
+      const base = baseOf(o, p),
+        diff = (Number(o.price) - Number(p.price)) * (p.side === "buy" ? 1 : -1),
+        q = mt5Quote(o.pair);
+      if (q === "JPY") return Math.abs(o.profit - base) <= Math.max(2, Math.abs(base) * .005);
+      if (q === "USD") {
+        if (rate) return Math.abs(o.profit - base * rate) <= Math.abs(base * rate) * tol + 3;
+        const lo = base * 100, hi = base * 220;
+        return o.profit >= Math.min(lo, hi) - 3 && o.profit <= Math.max(lo, hi) + 3
+      }
+      return Math.abs(o.profit) <= 1 || o.profit > 0 === diff > 0
+    };
+    /* 前の版で保存した取引は、決済のキーに損益が入っていない。同じキーの決済が2件あっても、保存した損益(bk.yen)で見分ける */
+    const legacy = {};
+    flat.forEach(t => {
+      t.mt5 && t.mt5.out && (legacy[t.mt5.out] = legacy[t.mt5.out] || []).push(t.bk && typeof t.bk.yen === "number" ? t.bk.yen : null)
+    });
+    const isUsedOut = d => {
+      if (usedOut[d.key]) return true;
+      const arr = d.key0 !== d.key && legacy[d.key0];
+      if (!arr) return false;
+      const i = arr.indexOf(d.profit);
+      if (i >= 0) return arr.splice(i, 1), true;
+      /* 損益が残っていない古い保存は、同じキーの決済が1件だけのときに限って、取り込み済みとみなす */
+      return oldKeyCount[d.key0] === 1 && arr.indexOf(null) >= 0
+    };
+    let outs = all.filter(d => d.io === "out" && !isUsedOut(d));
+    const sets = [], unmatched = [];
+    const take = (o, p, options) => {
+      left[p.id] -= o.vol;
+      sets.push({ out: o, from: p, options: options })
+    };
+    outs.filter(o => forced[o.key]).forEach(o => {
+      const c = pool.filter(p => fits(o, p, usd, .07)), p = c.filter(p => p.id === forced[o.key])[0];
+      p && (take(o, p, c), outs = outs.filter(x => x !== o))
+    });
+    /* 同じ時刻にまとめて決済された分のレートを、決済どうしで確かめる。
+       同じ画面の中の決済は、ほぼ同じレート(1ドル=約160円など)で円に換わっているはず。
+       いちばん多くの決済が同じレートを指す値を、その画面のレートとする。 */
+    let R = 0;
+    const cands = [];
+    outs.forEach(o => {
+      if (mt5Quote(o.pair) !== "USD") return;
+      pool.forEach(p => {
+        if (!fits(o, p, usd, .07)) return;
+        const bs = baseOf(o, p), r = bs ? o.profit / bs : 0;
+        r >= 100 && r <= 220 && cands.push({ o: o.key, r: r })
+      })
+    });
+    let bestSup = 0;
+    cands.forEach(x => {
+      const near = cands.filter(y => Math.abs(y.r / x.r - 1) <= .02), sup = {};
+      near.forEach(y => { sup[y.o] = 1 });
+      const n = Object.keys(sup).length;
+      n > bestSup && (bestSup = n, R = near.reduce((s, y) => s + y.r, 0) / near.length)
+    });
+    const cand = o => {
+      const loose = pool.filter(p => fits(o, p, usd, .07));
+      if (!R || mt5Quote(o.pair) !== "USD") return loose;
+      const tight = pool.filter(p => fits(o, p, R, .03));
+      return tight.length ? tight : loose
+    };
+    /* ずれの大きさ(小さいほど、その組み合わせらしい) */
+    const cost = (o, p) => {
+      const bs = baseOf(o, p), q = mt5Quote(o.pair);
+      if (q === "USD" && R && bs) return Math.abs(Math.log(Math.max(o.profit / bs, 1e-6) / R));
+      if (q === "JPY" && bs) return Math.abs(o.profit - bs) / Math.abs(bs);
+      return 0
+    };
+    /* 組み合わせを全部ためして、決済がいちばん多く組になり、ずれの合計がいちばん小さいものを選ぶ */
+    const todo = outs.slice().sort((a, b) => a.ts < b.ts ? -1 : a.ts > b.ts ? 1 : 0), cs = todo.map(cand);
+    let bestM = -1, bestC = Infinity, bestPick = [], nodes = 0;
+    const cur = [];
+    const dfs = (i, m, cs0) => {
+      if (i === todo.length) {
+        (m > bestM || m === bestM && cs0 < bestC) && (bestM = m, bestC = cs0, bestPick = cur.slice());
+        return
+      }
+      if (++nodes > 40000) return;
+      const o = todo[i];
+      cs[i].forEach(p => {
+        if (left[p.id] < o.vol - 1e-9) return;
+        left[p.id] -= o.vol, cur[i] = p;
+        dfs(i + 1, m + 1, cs0 + cost(o, p));
+        left[p.id] += o.vol
+      });
+      cur[i] = null;
+      dfs(i + 1, m, cs0)
+    };
+    dfs(0, 0, 0);
+    todo.forEach((o, i) => {
+      const p = bestPick[i];
+      p ? take(o, p, cs[i]) : unmatched.push(o)
+    });
+    /* 候補が2つ以上あり、価格がちがうものは、利用者に確かめる */
+    sets.forEach(s => {
+      const c0 = cost(s.out, s.from);
+      s.ask = s.options.length > 1 && s.options.some(p => p !== s.from && Number(p.price) !== Number(s.from.price) && cost(s.out, p) - c0 < .01)
+    });
+    sets.sort((a, b) => a.out.ts < b.out.ts ? -1 : 1);
+    const opens = pool.filter(p => p.deal && left[p.id] > 1e-9).map(p => Object.assign({}, p, { vol: Math.round(left[p.id] * 1e4) / 1e4 }));
+    return { sets: sets, opens: opens, unmatched: unmatched, pool: pool }
+  };
 
   /* ---- 0.2.0: money management ----
      balance = the amount entered + yen P&L of trades closed at or after the time it was entered.
@@ -525,7 +708,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       lc = (fxMoney().lc === 100 ? 100 : 50) / 100,
       MR = .04,
       p = q(t.price),
-      u = q(t.lot) * (F().lotUnits || 1e5),
+      u = q(t.lot) * mt5Contract(t.pair, F().lotUnits),
       y = fxQy(t.pair),
       o = {
         has: !!bl,
@@ -582,11 +765,6 @@ body{padding-top:env(safe-area-inset-top,0px)}
         '<div class="empty" style="padding:10px 12px;font-size:13px;display:flex;flex-direction:column;gap:4px"><div class="hrow"><span>' +
         Dt(bl.at) + 'に入力</span><span class="r num">' + fxYen(bl.base) + '</span></div><div class="hrow"><span>その後の決済 ' + bl.n +
         '回</span><b class="r num ' + I(bl.add) + '">' + zt(bl.add) + "</b></div></div>"), h +=
-      '</div><div style="display:flex;flex-direction:column;gap:8px;padding:12px 0"><div style="display:flex;flex-direction:column"><span style="font-size:15px">ロスカットの水準(証拠金維持率)</span></div>' +
-      Et([
-        ["50", "50%"],
-        ["100", "100%"]
-      ], String(mo.lc === 100 ? 100 : 50), "st.lc") +
       '</div></div></section>',
       h
   }
@@ -598,13 +776,16 @@ body{padding-top:env(safe-area-inset-top,0px)}
 
   /* ---- 0.2.0: free tags (optional, several per trade) ---- */
   const fxTagMax = 5,
-    fxTagClean = t => String(t || "").replace(/[\s\u3000]+/g, " ").trim().slice(0, 12),
+    fxTagClean = t => String(t || "").replace(/[\s\u3000]+/g, " ").trim(),
     fxTagList = t => {
       const s = {};
       _().trades.forEach(e => (e.ftags || []).forEach(a => {
         s[a] = (s[a] || 0) + 1
       }));
-      const e = Object.keys(s).sort((a, n) => s[n] - s[a] || (a < n ? -1 : 1)).slice(0, 12);
+      (F().tagList || []).forEach(a => {
+        s[a] = s[a] || 0
+      });
+      const e = Object.keys(s).filter(a => (F().tagHidden || []).indexOf(a) < 0).sort((a, n) => s[n] - s[a] || (a < n ? -1 : 1)).slice(0, 12);
       return (t || []).forEach(a => {
         e.indexOf(a) < 0 && e.push(a)
       }), e
@@ -631,7 +812,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
         return '<button type="button" class="chip soft" data-a="' + e + '.ftag" data-v="' + f(r) + '"' + X(o) + (p ? " disabled" : "") +
           ' style="font-size:14px;padding:0 14px' + (p ? ";opacity:.45" : "") + '">' + f(r) + "</button>"
       }).join("") + "</div>" : "") +
-      '<div class="inrow"><input class="in" type="text" maxlength="12" autocomplete="off" enterkeyhint="done" placeholder="新しいタグ(例: 押し目)" aria-label="新しいタグ" value="' +
+      '<div class="inrow"><input class="in" type="text" autocomplete="off" enterkeyhint="done" placeholder="新しいタグ(例: 押し目)" aria-label="新しいタグ" value="' +
       f(s) + '" data-in="' + e + '.ftin" data-enter="' + e + '.ftadd" style="height:44px;font-size:16px;font-weight:400"><button type="button" class="nowbtn" style="height:44px;width:64px' +
       (i ? ";opacity:.5" : "") + '" data-a="' + e + '.ftadd"' + (i ? " disabled" : "") + ">追加</button></div>" +
       "</div>"
@@ -658,7 +839,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       r = q(n),
       o = q(e);
     if (!isFinite(i) || !isFinite(r) || !isFinite(o)) return NaN;
-    const p = (r - i) * oe(s) * o * (l || 1e5),
+    const p = (r - i) * oe(s) * o * mt5Contract(t, l),
       c = ls(t);
     return Math.round(c === "JPY" ? p : p * (Ye[c] || 150))
   }
@@ -689,7 +870,8 @@ body{padding-top:env(safe-area-inset-top,0px)}
   function re(t) {
     const s = F();
     t.pips = is(t.pair, t.side, t.entry, t.close.price), t.yen = js(t.pair, t.side, t.lot, t.entry, t.close.price, s
-      .lotUnits), t.approx = hs(t.pair)
+      .lotUnits), t.approx = hs(t.pair);
+    t.bk && t.bk.sig === [t.pair, t.side, Number(t.lot), Number(t.entry), Number(t.close.price)].join("|") && (t.yen = t.bk.yen, t.approx = !1)
   }
 
   function Us(t, s) {
@@ -718,12 +900,12 @@ body{padding-top:env(safe-area-inset-top,0px)}
      id は x:種類:値 (例: x:method:range)。判定は「その取引の値が、その条件と同じか」だけ。 */
   function xr(id) {
     const p = String(id).split(":");
-    return p[0] === "x" && p.length >= 3 && (p[1] === "method" || p[1] === "pair" || p[1] === "conf" || p[1] === "mood") ? {
+    return p[0] === "x" && p.length >= 3 && (p[1] === "method" || p[1] === "pair") ? {
       d: p[1],
       k: p.slice(2).join(":")
     } : null
   }
-  const xrId = (dim, k) => (dim === "method" || dim === "pair" || dim === "conf" || dim === "mood") && k ? "x:" + dim + ":" + k : null,
+  const xrId = (dim, k) => (dim === "method" || dim === "pair") && k ? "x:" + dim + ":" + k : null,
     xrVal = (r, s) => r.d === "method" ? s.method : r.d === "pair" ? s.pair : r.d === "conf" ? s.conf : s.mood,
     xrShow = (r, v) => (r.d === "method" ? Lt(v) : r.d === "pair" ? v : r.d === "conf" ? rt(Kt, v) : rt(BT(), v)) || v,
     xrLabel = {
@@ -807,7 +989,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
   /* ---- 項目で決めるNGルール ----
      id は s:i|o:項目:値1,値2 (値は encodeURIComponent)。 i=選んだものでは入らない / o=選んだもの以外では入らない
      項目: mood=感情 / method=手法 / pair=通貨ペア / side=売買 / conf=確信度 / tag=タグ / dow=曜日(0=日〜6=土) */
-  const srDims = ["mood", "method", "pair", "side", "conf", "tag", "dow"],
+  const srDims = ["method", "pair", "side", "tag", "dow"],
     srDow = ["日", "月", "火", "水", "木", "金", "土"],
     srLabel = {
       mood: "感情",
@@ -905,6 +1087,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       case "lowconf":
         return s.conf ? s.conf === "low" : !1;
       case "nosl":
+        if (s.mt5 && !s.sl) return null;
         return !(s.sl !== "" && s.sl != null && isFinite(q(s.sl)));
       case "rr1":
         return e.okRR ? e.rr < 1 - 1e-9 : null;
@@ -917,7 +1100,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       case "lose3":
         return pe(s.entryAt, s.id) >= 3;
       case "late":
-        return s.status !== "closed" ? null : s.close.reason === "late" || isFinite(e.slP) && s.pips < e.slP - .5;
+        return s.status !== "closed" || s.mt5 && !s.sl && !s.close.reason ? null : s.close.reason === "late" || isFinite(e.slP) && s.pips < e.slP - .5;
       case "weekend":
         return s.status !== "closed" ? null : Ge(s.entryAt, s.close.at);
       default: {
@@ -1111,19 +1294,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
         name: a => a,
         say: a => a + "のとき"
       }];
-    return s.fields.conf && e.push({
-      id: "conf",
-      label: "確信度",
-      key: a => a.conf || "",
-      name: a => a ? rt(Kt, a) : "未入力",
-      say: a => "確信度「" + rt(Kt, a) + "」のとき"
-    }), s.fields.mood && e.push({
-      id: "mood",
-      label: "感情",
-      key: a => a.mood || "",
-      name: a => a ? rt(BT(), a) : "未入力",
-      say: a => "感情が「" + rt(BT(), a) + "」のとき"
-    }), t && e.push({
+    return t && e.push({
       id: "after",
       label: "負けた直後",
       auto: !0,
@@ -1319,10 +1490,6 @@ body{padding-top:env(safe-area-inset-top,0px)}
     return qe(c / (c + p * p), c / 2, .5)
   }
   const Qe = {
-    "mood:rush": "rush",
-    "mood:revenge": "revenge",
-    "mood:bored": "bored",
-    "conf:low": "lowconf",
     "after:y": "after"
   };
 
@@ -1620,12 +1787,12 @@ body{padding-top:env(safe-area-inset-top,0px)}
     E = {
       stack: [],
       cur: {
-        name: "check",
+        name: "tagq",
         p: {}
       }
     },
     xs = !qt,
-    pa = ["home", "check", "stats", "tend"];
+    pa = ["tagq", "home", "stats", "tend"];
   let ws = null;
 
   /* 戻ったときに、離れる前のスクロール位置へ戻すため、画面を離れるときに位置をおぼえておく */
@@ -1715,7 +1882,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
   function ta(t) {
     const s = (e, a, n) => '<button type="button" data-a="tab" data-v="' + e + '"' + (t === e ?
       ' aria-current="page"' : "") + '><span class="ic">' + a + "</span><span>" + n + "</span></button>";
-    return '<nav class="nav" aria-label="メイン">' + s("home", z.home(), "ホーム") + s("check", z.plus(), "記録") + s("stats",
+    return '<nav class="nav" aria-label="メイン">' + s("tagq", H('<path d="M9 11l3 3 8-8"/><path d="M20 12v7H4V5h11"/>'), "手法付け") + s("home", z.home(), "ホーム") + s("stats",
       z.chart(), "成績") + s("tend", z.bulb(), "傾向") + "</nav>"
   }
   const sa = () => ut() ? "" :
@@ -2647,7 +2814,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       '</span><span class="r" style="display:flex;align-items:center;gap:6px">' + (t.approx ?
         '<span class="tagc ap">概算</span>' : "") + '<span class="' + I(t.yen) +
       '" style="font-size:14px;font-weight:700">' + zt(t.yen) +
-      '</span></span></div><div class="tagrow"><span class="tagc">' + f(Lt(t.method)) + "</span>" + (s ?
+      '</span></span></div><div class="tagrow"><span class="tagc">' + f(Lt(t.method)) + "</span>" + (t.legs ? '<span class="tagc o">ナンピン ' + t.legs.length + "回</span>" : "") + (s ?
         '<span class="tagc o">' + s + "</span>" : "") + (Bt(t) ? '<span class="tagc ok">' + z.check(11, 3.2) +
         "計画どおり</span>" : "") + (e ? '<span class="tagc ng">NGルールに当たった</span>' : "") + "</div></button>"
   }
@@ -2760,12 +2927,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
         "</span></div>" :
         '<span class="tagc" style="align-self:flex-start;font-size:13px;font-weight:700;background:var(--pri-soft2);color:var(--pri-d)">保有中</span>'
         ) + "</div>", a) {
-      const p = Ae(s);
-      n +=
-        '<section class="card" aria-labelledby="h-rv"><h2 id="h-rv" class="h2s">ふりかえり</h2><div class="hrow" style="gap:8px;flex-wrap:wrap"><span class="pill ' +
-        (p.plan ? "pri" : p.warn ? "bad" : "auto") + '">' + (p.plan ? "計画どおり" : p.short) +
-        '</span><span style="font-size:13px;color:var(--sub)">' + p.title + "</span></div>" + ye(s) + (at().length ?
-          '<div style="border-top:1px solid var(--line2)">' + Ee(s) + "</div>" : "") + "</section>"
+      n += npDetail(s)
     }
     const l = ft(s),
       i = (p, c) => '<div class="kv"><span>' + p + "</span><span>" + c + "</span></div>";
@@ -2776,9 +2938,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
         ")" : "") : "—") + i("TP", s.tp ? f(s.tp) + (isFinite(l.tpP) ? "(" + j(l.tpP) + ")" : "") : "—") + "</div></section>", n +=
       '<section aria-labelledby="h-why" style="display:flex;flex-direction:column;gap:8px"><h2 id="h-why" class="sec-h" style="color:var(--ink2)">理由</h2><div class="card list">' +
       i("手法", f(Lt(s.method))) + (a ? i("決済方法", s.close.how ===
-        "tp" ? "TPで利確" : s.close.how === "sl" ? "SLで損切り" : "自分で決済") + (s.close.how === "other" ? i("決済の理由", rt(as, s.close.reason) || "未選択") : "") : "") + (e.fields.conf ? i("確信度", s.conf ? rt(Kt, s.conf) : "未入力") : "") + (e.fields
-        .mood ? i("感情(エントリー)", s.mood ? rt(BT(), s.mood) : "未入力") + (a && s.close.mood ? i("感情(決済)", rt(BT(), s.close
-          .mood)) : "") : "") + i("タグ", s.ftags && s.ftags.length ? f(s.ftags.join("、")) : "なし") + "</div></section>";
+        "tp" ? "TPで利確" : s.close.how === "sl" ? "SLで損切り" : "自分で決済") + (s.close.how === "other" ? i("決済の理由", rt(as, s.close.reason) || "未選択") : "") : "") + i("タグ", s.ftags && s.ftags.length ? f(s.ftags.join("、")) : "なし") + "</div></section>";
     const r = [s.memo, a ? s.close.memo : ""].filter(Boolean),
       o = (s.imgs || []).concat(a ? s.close.imgs || [] : []);
     return n +=
@@ -2786,12 +2946,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       (r.length ? r.map(p => '<p style="margin:0;font-size:15px;line-height:1.7;white-space:pre-wrap">' + f(p) +
         "</p>").join("") : '<p style="margin:0;font-size:14px;color:var(--muted)">メモはありません</p>') + (o.length ? Vs(o,
         null, "dt.open", !1) : "") + (!ut() && !o.length ? $t("チャート画像も一緒に残す", "有料プランなら、記録と決済のときに画像を付けられます") : "") +
-      "</div></section>", a || (n += '<button type="button" class="btn pri press sm" data-a="closeOpen" data-v="' +
-        f(s.id) + '">決済を記録</button>'), n += '<button type="button" class="btn ghost" data-a="go" data-v="edit:' + f(
-        s.id) + '">編集する</button>', Ps === s.id ? n +=
-      '<div class="notice" style="display:flex;flex-direction:column;gap:10px"><span>この取引を削除します。元に戻せません。</span><div class="grid2"><button type="button" class="btn ghost" data-a="dt.delno">やめる</button><button type="button" class="btn danger" data-a="dt.delyes" data-v="' +
-      f(s.id) + '">削除する</button></div></div>' : n +=
-      '<button type="button" class="btn danger" data-a="dt.del" data-v="' + f(s.id) + '">この取引を削除</button>', n +=
+      "</div></section>", a || (n += '<p class="empty" style="margin:0">決済は、その後の約定スクショを取り込むと自動で入ります。</p>'), n +=
       "</main>", Ds && (n +=
         '<div class="lightbox" role="dialog" aria-modal="true" aria-label="画像"><button type="button" class="ib" data-a="dt.close" aria-label="閉じる">' +
         z.x(20) + '</button><img src="' + Ds + '" alt="添付画像"></div>'), n + st("", {
@@ -2844,7 +2999,8 @@ body{padding-top:env(safe-area-inset-top,0px)}
     })));
     const a = R,
       n = F(),
-      l = Qs.concat($s, te);
+      l = Qs.concat($s, te, fxExtra);
+    l.indexOf(a.pair) < 0 && l.push(a.pair);
     let i = pt("取引を編集", {
       back: !0
     }) + '<main class="body g20">';
@@ -2858,13 +3014,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       '<div class="fld"><div class="lbl">手法</div><div class="grid2">' + n.tags.filter(p => p.on || p.id === a
         .method).map(p => '<button type="button" class="tile" data-a="ed.method" data-v="' + f(p.id) + '"' + X(a
           .method === p.id) + "><span>" + f(p.name) + '</span><span class="tk">' + z.check(14, 3) +
-        "</span></button>").join("") + "</div></div>", n.fields.mood && (i +=
-        '<div class="fld"><div class="lbl">感情(エントリー)</div><div class="chips">' + BTon(a.mood).map(p =>
-          '<button type="button" class="chip soft" data-a="ed.mood" data-v="' + p[0] + '"' + X(a.mood === p[0]) +
-          ">" + p[1] + "</button>").join("") + "</div></div>"), n.fields.conf && (i +=
-        '<div class="fld"><div class="lbl">確信度</div><div class="chips">' + Kt.map(p =>
-          '<button type="button" class="chip soft" style="padding:0 20px" data-a="ed.conf" data-v="' + p[0] + '"' +
-          X(a.conf === p[0]) + ">" + p[1] + "</button>").join("") + "</div></div>");
+        "</span></button>").join("") + "</div></div>";
     i += fxTagsHtml(a.ftags, a.ftDraft || "", "ed");
     const r = (p, c, d, g) => '<div><label for="' + p + '">' + c + '</label><input id="' + p +
       '" class="in" type="text" inputmode="decimal" autocomplete="off" value="' + f(d) + '" data-in="ed.' + g +
@@ -3054,8 +3204,8 @@ body{padding-top:env(safe-area-inset-top,0px)}
         ["yen", "円"],
         ["pips", "pips"]
       ], v.tUnit, "ss.tunit", "sm") + '</div></div><div class="card">' , u.length ? h += oa(u, l < e ? e : l, i, nt, Jt, S) : h += '<p class="empty" style="margin:0">' + (t.length ? "この期間の取引はありません" :
-        "決済を記録すると、ここに損益の推移が出ます") + "</p>", h += "</div></section>", c.length) {
-      const A = ms(!1).concat([{
+        "約定スクショを取り込むと、ここに損益の推移が出ます") + "</p>", h += "</div></section>", c.length) {
+      const A = ms(!1).concat([{ id: "nanpin", label: "ナンピン", key: a => a.legs && a.legs.length > 1 ? "y" : "n", name: a => a === "y" ? "ナンピンあり" : "ナンピンなし" }, {
           id: "ftag",
           label: "タグ",
           multi: !0,
@@ -3112,39 +3262,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
           .n + "回" + (w.s.n < 10 ? '<span class="few">回数少</span>' : "") +
           '</span></div><div class="c3"><b class="' + I(isFinite(et(w)) ? et(w) : 0) + '">' + Ft(w) +
           '</b></div><div class="c3">' + w.s.win + '%</div><div class="c3"><b class="' + I(isFinite(Y(w)) ? Y(w) :
-            0) + '">' + Ut(w) + "</b></div>" + rbar(w) + "</div>").join("") + "</div></div></section>", F().fields.mood) {
-        const w = [
-            ["rush", rt(BT(), "rush") || "焦り"],
-            ["revenge", rt(BT(), "revenge") || "取り返したい"]
-          ].map(k => {
-            const Q = c.filter(yt => yt.mood === k[0]);
-            return {
-              name: k[1],
-              n: Q.length,
-              pips: W(Q, yt => yt.pips)
-            }
-          }),
-          Z = W(w, k => k.n),
-          lt = W(w, k => k.pips),
-          B = d.pips - lt,
-          Rt = Math.max(Math.abs(d.pips), Math.abs(B)) || 1;
-        h += '<section class="grp" aria-labelledby="h-emo"><div class="glab"><h2 id="h-emo">感情で入ったトレード</h2></div><div class="card">', Z ? h +=
-          '<div class="card list" style="border-color:var(--line)">' + w.map(k => '<div class="kv"><span>' + k
-            .name + '</span><span class="num" style="color:var(--sub);margin-left:auto;margin-right:12px">' + k.n +
-            '回</span><b class="num ' + I(k.pips) + '" style="min-width:90px;text-align:right">' + (k.n ? j(k.pips) :
-              "—") + "</b></div>").join("") +
-          '<div class="kv"><b>合計</b><span class="num" style="color:var(--sub);margin-left:auto;margin-right:12px">' +
-          Z + '回</span><b class="num ' + I(lt) + '" style="min-width:90px;text-align:right">' + j(lt) +
-          '</b></div></div><span style="font-size:14px;line-height:1.6;color:var(--ink2)">この' + Z + "回を除いて計算すると、" +
-          (n === "month" ? "今月" : n === "all" ? "全体" : "この期間") +
-          'の損益は</span><div style="display:flex;flex-direction:column;gap:8px"><div class="hbar"><span>いま</span><div class="t"><i style="width:' +
-          Math.round(Math.max(0, d.pips) / Rt * 100) + '%;background:var(--gain)"></i></div><b class="num ' + I(d
-            .pips) + '">' + j(d.pips, 0) +
-          '</b></div><div class="hbar"><span>除くと</span><div class="t"><i style="width:' + Math.round(Math.max(0,
-            B) / Rt * 100) + '%;background:var(--gain)"></i></div><b class="num ' + I(B) + '">' + j(B, 0) +
-          '</b></div></div>' : h +=
-          '<p class="empty" style="margin:0">この期間に、焦り・取り返したいで入った取引はありません。</p>', h += "</div></section>"
-      }
+            0) + '">' + Ut(w) + "</b></div>" + rbar(w) + "</div>").join("") + "</div></div></section>", !1) {}
     }
     return h += "</main>", h + st("", {
       tab: "stats"
@@ -3339,8 +3457,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
         cs(y + "T00:00") + '</b><span style="font-size:13px;color:var(--muted)">' + A.n + '回</span><b class="r num ' +
         I(a ? A.yen : A.pips) + '" style="font-size:18px;font-weight:800">' + (a ? zt(A.yen) : j(A.pips)) +
         '</b></div><div class="hrow"><span class="num" style="font-size:13px;color:var(--sub)">' + (a ? j(A.pips) :
-          zt(A.yen)) + '</span><button type="button" class="link r" data-a="ss.toHome" data-v="' + y +
-        '" style="font-size:14px">この日の取引を見る</button></div></div>' : '<div class="empty">この月には、選んだ期間の取引がありません</div>') +
+          zt(A.yen)) + '</span></div></div>' : '<div class="empty">この月には、選んだ期間の取引がありません</div>') +
       '<p class="fine" style="padding:0 4px">取引した' + P.length + "日のうち、プラスの日は" + Jt + "日</p></div>"
   }
   m["ss.period"] = t => {
@@ -3402,13 +3519,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
     let e = "",
       add = "";
     /* NGルールの条件: 登録ずみなら「NGルールです」。まだなら、カード右上に「+ NGルールに加える」を置く */
-    return t.rule && (s.indexOf(t.rule) >= 0 ? e =
-        '<div class="hrow" style="font-size:13px;color:var(--pri-d);font-weight:700"><span class="ico s good">' + z
-        .check(12) +
-        '</span><span>NGルールです</span><button type="button" class="link r" data-a="go" data-v="rules">ルールを見る</button></div>' :
-        t.good || (add = '<button type="button" class="ngadd" data-a="rl.add" data-v="' + t.rule +
-          '" aria-label="この条件をNGルールに加える">' + z.add(14) + "<span>NGルールに加える</span></button>")),
-      '<article class="tcard ' + (t.good ? "tg" : "tb") + '"><div class="hrow" style="gap:6px 8px;flex-wrap:wrap"><span class="ico m" aria-hidden="true" style="background:' + (t.good ? "var(--gain-soft);color:var(--gain)" : "var(--loss-soft);color:var(--loss)") + '">' +
+    return '<article class="tcard ' + (t.good ? "tg" : "tb") + '"><div class="hrow" style="gap:6px 8px;flex-wrap:wrap"><span class="ico m" aria-hidden="true" style="background:' + (t.good ? "var(--gain-soft);color:var(--gain)" : "var(--loss-soft);color:var(--loss)") + '">' +
       H(t.good ? '<path d="M12 19V5M5 12l7-7 7 7"/>' : '<path d="M12 5v14M5 12l7 7 7-7"/>', 16, 2.6) + '</span><span class="pill ' + (t.good ? "good" : "bad") +
       '">' + (t.good ? "成績が良い条件" : "成績が悪い条件") + "</span>" + (t.auto ? '<span class="pill auto">自動で検出</span>' : "") + add +
       "</div><h3>" + f(t.say) + "は、成績が" + (t.good ? "良い" : "悪い") + "傾向があります</h3>" + ca(t.name, t.a, "それ以外", t.b) + e +
@@ -3596,8 +3707,6 @@ body{padding-top:env(safe-area-inset-top,0px)}
         d.push('入る前チェックで<b class="mk">' + t.skips.length + "回見送りました</b>。" + (h ? "そのうち" + h + "回は、NGルールに当たったときです" :
           ""))
       }
-      const g = s.filter(h => h.mood === "rush" || h.mood === "revenge").length;
-      F().fields.mood && g === 0 && d.push('焦り・取り返したいで入った取引は<b class="mk">0回</b>でした');
       const u = s.filter(h => h.close.how === "tp");
       u.length && d.push("TPで利確した" + u.length + "回は、予定どおりの決済でした(合計 " + j(W(u, h => h.pips)) + ")"), e.length &&
         p === s.length && d.push('NGルールを<b class="mk">すべての取引で守れました</b>'), d.length && (a +=
@@ -3614,8 +3723,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       y.length && P.push("怖くなって早めに利確した取引が" + y.length + "回ありました。予定どおりの利確より、1回あたり平均 " + Math.abs(W(y, h => {
         const S = ft(h);
         return isFinite(S.tpP) ? S.tpP - h.pips : 0
-      }) / y.length).toFixed(1) + " pips 小さくなっています。"), g && P.push("焦り・取り返したいで入った取引が" + g + "回あり、合計は " + j(W(s
-        .filter(h => h.mood === "rush" || h.mood === "revenge"), h => h.pips)) + " でした。"), P.length && (a +=
+      }) / y.length).toFixed(1) + " pips 小さくなっています。"), P.length && (a +=
         '<section class="card" aria-labelledby="h-note"><h2 id="h-note">気づき</h2>' + P.slice(0, 3).map(h =>
           '<p style="margin:0;font-size:14px;line-height:1.8;color:var(--ink2)">' + h + "</p>").join("") +
         "</section>")
@@ -3655,14 +3763,9 @@ body{padding-top:env(safe-area-inset-top,0px)}
       t.pairs.length + "件 " + z.next(16) +
       '</span></button><button type="button" class="navrow" data-a="go" data-v="tags"><span>手法の編集</span><span class="r">' +
       Zt().length + "件 " + z.next(16) +
-      '</span></button><button type="button" class="navrow" data-a="go" data-v="moods"><span>感情の編集</span><span class="r">' +
-      moodOn().length + "件 " + z.next(16) +
-      '</span></button><button type="button" class="navrow" data-a="go" data-v="rules"><span>NGルール</span><span class="r">' +
-      at().length + "個 " + z.next(16) + "</span></button></div></section>" + fxMoneySettings(), e +=
+      '</span></button></div></section>' + fxMoneySettings(), e +=
       '<section aria-labelledby="h-input" style="display:flex;flex-direction:column;gap:8px"><h2 id="h-input" class="sec-h" style="color:var(--ink2)">記録する項目</h2><div class="card list">' +
       [
-        ["conf", "確信度"],
-        ["mood", "感情"],
         ["memo", "一言メモ"]
       ].map(a => '<div class="kv"><span id="tg-' + a[0] + '" style="color:var(--ink)">' + a[1] + "</span><span>" +
         Ys(t.fields[a[0]], "st.field", a[0], a[1]) + "</span></div>").join("") + "</div></section>", e +=
@@ -3681,7 +3784,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       ], s.plan, "st.plan") +
       '</div><div class="kv" style="min-height:60px"><span style="display:flex;flex-direction:column;color:var(--ink)"><span>見本のデータで表示</span></span><span>' +
       Ys(s.sample, "st.sample", "", "見本のデータで表示") + "</span></div>" +
-      '<button type="button" class="navrow" data-a="go" data-v="intro"><span>このアプリについて</span><span class="r">' + z.next(16) + "</span></button>" + (qt ? "" :
+      (qt ? "" :
         '<button type="button" class="navrow" data-a="go" data-v="install"><span>ホーム画面に追加する方法</span><span class="r">' +
         z.next(16) + "</span></button>") +
       '<button type="button" class="navrow" data-a="st.csv"><span style="display:flex;flex-direction:column"><span>記録をコピーして送る(CSV)</span></span><span class="r">' +
@@ -3728,14 +3831,14 @@ body{padding-top:env(safe-area-inset-top,0px)}
   }, m["st.csv"] = () => {
     const t = e => '"' + String(e == null ? "" : e).replace(/"/g, '""') + '"',
       s = [
-        ["状態", "通貨ペア", "売買", "ロット", "エントリー日時", "エントリー価格", "SL", "TP", "手法", "感情", "確信度", "決済日時", "決済価格",
+        ["状態", "通貨ペア", "売買", "ロット", "エントリー日時", "エントリー価格", "SL", "TP", "手法", "決済日時", "決済価格",
           "決済方法", "決済の理由", "pips", "円", "計画どおり", "タグ", "メモ"
         ].join(",")
       ];
     _().trades.slice().sort((e, a) => e.entryAt < a.entryAt ? -1 : 1).forEach(e => {
       const a = e.close || {};
       s.push([e.status === "closed" ? "決済済み" : "保有中", e.pair, e.side === "sell" ? "売り" : "買い", e.lot, e.entryAt
-        .replace("T", " "), e.entry, e.sl, e.tp, Lt(e.method), rt(BT(), e.mood), rt(Kt, e.conf), (a.at || "").replace("T", " "), a.price || "", a.how === "tp" ? "TP" : a.how ===
+        .replace("T", " "), e.entry, e.sl, e.tp, Lt(e.method), (a.at || "").replace("T", " "), a.price || "", a.how === "tp" ? "TP" : a.how ===
         "sl" ? "SL" : a.how ? "自分で" : "", rt(as, a.reason), e.status === "closed" ? e.pips : "", e
         .status === "closed" ? e.yen : "", e.status === "closed" ? Bt(e) ? "はい" : "いいえ" : "", (e.ftags || []).join("、"), [e.memo, a
           .memo
@@ -3759,7 +3862,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
       back: !0,
       settings: !1
     }) + '<main class="body g20">' + e("h-cross",
-      "クロス円", Qs) + e("h-str", "ドルストレート", $s) + e("h-oth", "その他", te) + "</main>" + st(
+      "クロス円", Qs) + e("h-str", "ドルストレート", $s) + e("h-oth", "その他", te) + e("h-ex", "ゴールド・原油・株価指数・暗号資産", fxExtra) + "</main>" + st(
       "", {
         tab: ""
       })
@@ -3794,18 +3897,18 @@ body{padding-top:env(safe-area-inset-top,0px)}
     }) + '<main class="body"><div class="card list">';
     return t.tags.forEach((i, r) => {
         mt.ren === i.id ? l +=
-          '<div class="kv" style="gap:8px;padding:8px 0"><input class="in" style="flex:1;height:44px" type="text" maxlength="12" value="' +
+          '<div class="kv" style="gap:8px;padding:8px 0"><input class="in" style="flex:1;height:44px" type="text" value="' +
           f(mt.renV) +
           '" data-in="tg.renv" aria-label="新しい名前"><button type="button" class="nowbtn" style="height:44px;width:64px" data-a="tg.rensave">保存</button></div>' :
-          l += '<div class="kv" style="gap:8px"><span id="tag' + r + '" style="color:' + (i.on ? "var(--ink)" :
+          l += '<div class="kv" style="gap:8px;border-bottom:0;padding-bottom:4px"><span id="tag' + r + '" style="color:' + (i.on ? "var(--ink)" :
             "var(--muted)") + ';flex:1;min-width:0;overflow-wrap:anywhere">' + f(i.name) +
           '</span><span class="num" style="margin-left:0;font-size:13px;color:var(--sub);flex:none">' + (n[i
             .id] || 0) +
           '回</span><button type="button" class="ib" style="margin-left:0" data-a="tg.ren" data-v="' + f(i.id) +
           '" aria-label="' + f(i.name) + 'の名前を変える">' + z.pen(18) + "</button>" + Ys(i.on, "tg.flip", i.id, i
-            .name + "を記録画面に出す") + "</div>"
+            .name + "を手法付け画面に出す") + "</div>" + '<div class="kv" style="gap:8px;padding:0 0 12px 16px"><span style="font-size:13px;color:var(--sub);flex:1;min-width:0">決済価格をTPに(プラスのみ)</span>' + Ys(i.tp, "tg.tp", i.id, i.name + "の決済価格をTPに入れる") + "</div>"
       }), l +=
-      '</div><div class="fld" style="gap:6px"><label class="lbl" for="newTag">手法を追加</label><div class="inrow"><input id="newTag" class="in" type="text" maxlength="12" placeholder="例: 押し目買い" value="' +
+      '</div><div class="fld" style="gap:6px"><label class="lbl" for="newTag">手法を追加</label><div class="inrow"><input id="newTag" class="in" type="text" placeholder="例: 押し目買い" value="' +
       f(mt.draft) +
       '" data-in="tg.draft"><button type="button" class="nowbtn" style="height:48px" data-a="tg.add"' + (!mt.draft.trim() ? ' disabled style="height:48px;opacity:.5"' : "") + ">追加</button></div></div>" + "</main>", l + st("", {
         tab: ""
@@ -3816,18 +3919,14 @@ body{padding-top:env(safe-area-inset-top,0px)}
     mt.renV = t
   }, m["tg.add"] = () => {
     const t = mt.draft.trim();
-    !t || (Zt().length >= 8 ? V("記録画面に出せる手法は8個までです") : (F().tags.push({
+    !t || (F().tags.push({
       id: "t" + ps(),
       name: t,
       on: !0
-    }), mt.draft = "", C(), b(), V("「" + t + "」を追加しました")))
+    }), mt.draft = "", C(), b(), V("「" + t + "」を追加しました"))
   }, m["tg.flip"] = t => {
     const s = F().tags.find(e => e.id === t);
     if (s) {
-      if (!s.on && Zt().length >= 8) {
-        V("記録画面に出せる手法は8個までです");
-        return
-      }
       if (s.on && Zt().length <= 1) {
         V("手法は1つ以上出してください");
         return
@@ -3852,11 +3951,9 @@ body{padding-top:env(safe-area-inset-top,0px)}
       '<section class="card" aria-labelledby="h-cmp"><h2 id="h-cmp">無料プランとのちがい</h2><div style="overflow-x:auto"><table class="cmpt"><thead><tr><th scope="col" style="text-align:left">項目</th><th scope="col">無料</th><th scope="col">有料</th></tr></thead><tbody>' +
       [
         ["記録できる回数", "無制限", "無制限"],
-        ["資金管理(実効レバレッジ・ロスカット)", "あり", "あり"],
         ["自由なタグ", "あり", "あり"],
         ["成績の期間を自由に指定", "なし", "あり"],
         ["傾向のお知らせ", "1件まで", "すべて"],
-        ["NGルール", "1個まで", "10個まで"],
         ["画像の添付(1回の記録ごと)", "なし", "3枚まで"],
         ["広告", "あり", "なし"]
       ].map(s => '<tr><th scope="row">' + s[0] + "</th><td>" + s[1] + '</td><td class="p">' + s[2] + "</td></tr>")
@@ -3903,7 +4000,7 @@ body{padding-top:env(safe-area-inset-top,0px)}
     t.lotUnits = Tt.lot, t.pairs = Ls.filter(s => Tt.sel[s]), t.last.pair = t.pairs[0], T.prefs.onboarded = !0, C(),
       x = null, !qt && !Be ? (E.stack = [], tt("install", {}, {
         replace: !0
-      })) : (E.stack = [], tt("check", {}, {
+      })) : (E.stack = [], tt("tagq", {}, {
         replace: !0
       }))
   };
@@ -4340,13 +4437,13 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
     p += '<div class="hrow" style="gap:8px"><span style="font-size:15px;font-weight:700">使っているルール</span><span class="num" style="font-size:14px;color:var(--sub)">' +
       e.length + " / " + s + '個</span><span class="r tagc" style="font-size:12px;font-weight:700;' + (t ? "background:var(--pri-soft2);color:var(--pri-d)" : "") + '">' +
       (t ? "有料プラン" : "無料プラン") + "</span></div>";
-    e.length || (p += '<p class="empty" style="margin:0">ルールを選ぶか、自分で作ると、記録画面で当たるかを確かめます。</p>');
+    e.length || (p += '<p class="empty" style="margin:0">ルールを選ぶか、自分で作ると、取り込んだ取引が当たるかを確かめます。</p>');
     e.forEach(c => {
       p += ngCmp(c, St[c].name, a.map(S => { const q = At(c, S); return { pips: S.pips, s: q === !0 ? "h" : q === !1 ? "k" : "n" } }), { rm: !0 });
     });
     e.length < s ? p += '<section class="card" aria-labelledby="h-add" style="border-color:var(--line)"><h2 id="h-add">ルールを追加(あと' + (s - e.length) + "個)</h2>" +
       '<button type="button" class="opt3" data-a="rl.new" style="border-color:var(--pri);background:var(--pri-soft)"><span class="ico pri" aria-hidden="true" style="width:40px;height:40px;border-radius:20px">' + z.add(20) +
-      '</span><span class="ot"><b>自分でルールを作る</b><span>感情・手法などの項目や、ロット・回数などの数字で決められます</span></span>' + z.next(18) + "</button>" +
+      '</span><span class="ot"><b>自分でルールを作る</b><span>手法・通貨ペアなどの項目や、ロット・回数などの数字で決められます</span></span>' + z.next(18) + "</button>" +
       '<div class="h2s" style="margin-top:4px">用意したルールから選ぶ</div>' +
       (shown.length ? shown.map(c => '<div class="rlrow"><button type="button" class="navrow" data-a="rl.add" data-v="' + c + '">' + ngTile(c, "pri", 36) +
         '<span style="min-width:0">' + St[c].name + "</span>" + (r[c] ? '<span class="r pill bad" style="font-size:11px">傾向から</span>' : "") + '</button><button type="button" class="rlx" data-a="rl.hide" data-v="' + c +
@@ -4460,19 +4557,10 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
     nrHm = x => x + ":00";
   /* 項目で決めるルールの種類(感情・手法・通貨ペア・売買・確信度・タグ・曜日) */
   const srKinds = [{
-      k: "mood",
-      t: "感情",
-      ex: "感情が「焦り」のときは入らない",
-      d: "記録画面で選んだ感情をもとに知らせます。焦りや、取り返したい気持ちでのエントリーを止めたい人向けです。",
-      ma: "選んだ感情のとき入らない",
-      mb: "選んだ感情以外のとき入らない",
-      pick: "感情",
-      edit: ["moods", "感情を編集"]
-    }, {
       k: "method",
       t: "手法",
       ex: "手法「ブレイク」では入らない",
-      d: "選んだ手法で入ろうとしたときに知らせます。成績の悪い手法を封印したり、「この手法だけ」と決めたりできます。",
+      d: "選んだ手法の取引を判定します。成績の悪い手法を封印したり、「この手法だけ」と決めたりできます。",
       ma: "選んだ手法では入らない",
       mb: "選んだ手法以外では入らない",
       pick: "手法",
@@ -4481,7 +4569,7 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       k: "pair",
       t: "通貨ペア",
       ex: "GBP/JPYでは入らない",
-      d: "選んだ通貨ペアで入ろうとしたときに知らせます。苦手なペアを避けたり、「このペアだけ」と決めたりできます。",
+      d: "選んだ通貨ペアの取引を判定します。苦手なペアを避けたり、「このペアだけ」と決めたりできます。",
       ma: "選んだペアでは入らない",
       mb: "選んだペア以外では入らない",
       pick: "通貨ペア",
@@ -4490,23 +4578,15 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       k: "side",
       t: "売買(買い・売り)",
       ex: "売りでは入らない",
-      d: "買い、または売りで入ろうとしたときに知らせます。苦手な向きを封印したい人向けです。",
+      d: "買い、または売りの取引を判定します。苦手な向きを封印したい人向けです。",
       ma: "選んだ向きでは入らない",
       mb: "選んだ向き以外では入らない",
       pick: "売買"
     }, {
-      k: "conf",
-      t: "確信度",
-      ex: "確信度が「低」のときは入らない",
-      d: "記録画面で選んだ確信度をもとに知らせます。自信のないエントリーを防ぎます。",
-      ma: "選んだ確信度のとき入らない",
-      mb: "選んだ確信度以外のとき入らない",
-      pick: "確信度"
-    }, {
       k: "tag",
       t: "タグ",
       ex: "タグ「ナンピン」がついているときは入らない",
-      d: "記録画面でつけたタグをもとに知らせます。「ナンピン」がついたら止める、「上位足と同じ向き」がないと入らない、といった使い方ができます。",
+      d: "取引に付けたタグで判定します。「ナンピン」がついたら止める、「上位足と同じ向き」がないと入らない、といった使い方ができます。",
       ma: "ついているとき入らない",
       mb: "ついていないとき入らない",
       pick: "タグ"
@@ -4514,7 +4594,7 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       k: "dow",
       t: "曜日",
       ex: "金曜日は入らない",
-      d: "エントリーする日の曜日で知らせます。苦手な曜日や、値動きが荒れやすい曜日を避けたいときに。",
+      d: "エントリーした日の曜日で判定します。苦手な曜日や、値動きが荒れやすい曜日を避けたいときに。",
       ma: "選んだ曜日は入らない",
       mb: "選んだ曜日以外は入らない",
       pick: "曜日"
@@ -4647,7 +4727,7 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       o += '<div class="fld" style="gap:8px"><div class="lblrow"><span class="lbl">' + kd.pick + "を選ぶ(複数選べます)</span>" + (kd.edit ? '<button type="button" class="link" data-a="go" data-v="' + kd.edit[0] + '">' + kd.edit[1] + "</button>" : "") + "</div>" +
         (opts.length ? '<div class="chips">' + opts.map(op => '<button type="button" class="chip soft" data-a="sr.v" data-v="' + f(op[0]) + '"' + X(nrs.sel.indexOf(op[0]) >= 0) + ">" + f(op[1]) + "</button>").join("") + "</div>" :
           '<div class="hint">まだ' + kd.pick + "がありません。" + (kd.k === "tag" ? "下の欄に入力して追加できます。" : "") + "</div>");
-      kd.k === "tag" && (o += '<div class="inrow"><input class="in" type="text" maxlength="12" autocomplete="off" enterkeyhint="done" placeholder="新しいタグを入力" aria-label="タグを追加" value="' + f(nrs.tin) +
+      kd.k === "tag" && (o += '<div class="inrow"><input class="in" type="text" autocomplete="off" enterkeyhint="done" placeholder="新しいタグを入力" aria-label="タグを追加" value="' + f(nrs.tin) +
         '" data-in="sr.tin" data-enter="sr.tadd" style="height:44px;font-size:16px;font-weight:400"><button type="button" class="nowbtn" style="height:44px;width:64px' + (fxTagClean(nrs.tin) ? "" : ";opacity:.5") +
         '" data-a="sr.tadd"' + (fxTagClean(nrs.tin) ? "" : " disabled") + ">追加</button></div>");
       o += "</div>";
@@ -4658,7 +4738,7 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
         '<div class="hint">' + (kd.k === "tag" ? nrs.m === "i" ? "複数選ぶと、どれか1つでもついていれば知らせます。" : "複数選ぶと、どれもついていないときに知らせます。" : nrs.m === "i" ? "複数選ぶと、どれか1つでも当てはまれば知らせます。" : "複数選ぶと、そのどれにも当てはまらないときに知らせます。") + "</div></div>";
       return o + (ck.bad && ck.msg ? '<div class="err" role="alert">' + ck.msg + "</div>" : "") + nrPreview(ck) + "</div>"
     },
-    nrPreview = ck => ck.name && !ck.bad ? '<div class="fld" style="gap:8px"><span class="lbl">記録画面では、こう知らせます</span>' + ngRow({
+    nrPreview = ck => ck.name && !ck.bad ? '<div class="fld" style="gap:8px"><span class="lbl">当たると、こう表示します</span>' + ngRow({
       id: ck.id,
       name: ck.name,
       s: "hit",
@@ -4698,8 +4778,8 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
     }) + '<main class="body g20">';
     p += '<section class="card" style="background:var(--pri-soft);border-color:var(--pri);gap:10px">' +
       '<h2 style="font-size:17px;line-height:1.5">自分だけのNGルールを作れます</h2>' +
-      '<p style="margin:0;font-size:14px;line-height:1.7;color:var(--ink2)">感情や手法などの「項目」でも、ロットや回数などの「数字」でも決められます。当てはまりそうなときは、記録画面で赤く知らせます。</p>' +
-      '<div style="display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.6;color:var(--ink2)">' + ["入れた内容から、記録画面で自動チェック", "成績で、守った・守らなかったときを比較"]
+      '<p style="margin:0;font-size:14px;line-height:1.7;color:var(--ink2)">手法や通貨ペアなどの「項目」でも、ロットや回数などの「数字」でも決められます。当てはまった取引は「当たった」と記録します。</p>' +
+      '<div style="display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:1.6;color:var(--ink2)">' + ["取り込んだ取引を自動でチェック", "成績で、守った・守らなかったときを比較"]
       .map(o => '<div class="hrow" style="align-items:flex-start;gap:8px"><span class="ico s good" style="margin-top:1px">' + z.check(12) + "</span><span>" + o + "</span></div>").join("") + "</div>" +
       '<div class="hrow" style="gap:8px"><span class="tagc" style="font-size:12px;font-weight:700">' + (room > 0 ? "あと" + room + "個 作れます" : "ルールがいっぱいです") + "</span><span class=\"tagc\" style=\"font-size:12px\">" + (ut() ? "有料プラン: 10個まで" : "無料プラン: 1個まで") + "</span></div></section>";
     room <= 0 && (p += ut() ? '<div class="notice" style="font-size:13px">ルールは10個までです。どれか1つを外すと作れます。</div>' : $t("無料プランのルールは1個までです", "有料プランなら10個まで使えます。別のルールにしたいときは、今のルールを外してください。"));
@@ -4771,51 +4851,12 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
   };
   U.intro = () => {
     const t = T.prefs.onboarded,
-      e = 'style="margin:0;font-size:15px;line-height:1.8;color:var(--ink2)"',
-      cap = () => '<span class="tagc o" style="align-self:flex-start;font-size:11px;font-weight:700">サンプル</span>',
-      mock = n => '<div style="background:var(--faint);border-radius:14px;padding:8px;margin:0 -8px;display:flex;flex-direction:column;gap:8px">' + n + "</div>",
-      eg = (id, ttl, txt) => '<div style="display:flex;align-items:flex-start;gap:12px;padding:12px;border-radius:14px;background:var(--faint)">' + ngTile(id, "pri", 40) +
-        '<div style="display:flex;flex-direction:column;gap:2px;min-width:0"><b style="font-size:14px;line-height:1.5">' + ttl +
-        '</b><span style="font-size:13px;line-height:1.6;color:var(--ink2)">' + txt + "</span></div></div>",
-      blk = (ic, ttl, body) => '<section class="card" style="gap:12px;padding:18px 16px"><div class="hrow" style="gap:12px;align-items:center"><span class="ico pri" aria-hidden="true">' +
-        H(ic, 18, 2.2) + '</span><h2 style="margin:0;font-size:17px;font-weight:800;line-height:1.5">' + ttl + "</h2></div>" + body + "</section>",
-      dims = [["pair", "通貨ペア"], ["method", "手法"], ["mood", "感情"], ["tag", "タグ"]],
-      tbl = '<div class="ctab" style="background:var(--card);border-radius:12px;padding:8px 10px"><div class="hd"><span>条件</span><span style="text-align:right">累計損益</span><span style="text-align:right">勝率</span><span style="text-align:right">1回あたり</span></div>' +
-        introSample[introDim].map(r => '<div class="rw"><div class="nm"><b>' + r[0] + '</b><span class="num">' + r[1] + '回</span></div><div class="c3"><b class="' + I(r[2]) + '">' + j(r[2]) +
-          '</b></div><div class="c3">' + r[3] + '%</div><div class="c3"><b class="' + I(r[4]) + '">' + j(r[4]) + "</b></div></div>").join("") + "</div>",
-      ngcard = ngPanel([{ id: "max3", name: "1日3回まで", s: "hit", sub: "今日はもう3回入っています" }, { id: "after", name: "負けた後30分は入らない", s: "ok" },
-        { id: "nosl", name: "損切りを決めずに入らない", s: "ok" }], { style: ";pointer-events:none" });
-    let a = (t ? pt("このアプリについて", {
-        back: !0,
-        settings: !1
-      }) : "") + '<main class="body g20"' + (t ? "" : ' style="padding-top:28px"') + ">";
+      e = 'style="margin:0;font-size:15px;line-height:1.8;color:var(--ink2)"';
+    let a = (t ? pt("このアプリについて", { back: !0, settings: !1 }) : "") + '<main class="body g20"' + (t ? "" : ' style="padding-top:28px"') + ">";
     a += '<div class="card ruled" style="gap:14px;padding:22px 18px"><h1 style="margin:0;font-size:26px;font-weight:800;line-height:1.45">記録から<br>自分のクセを<br>見つける。</h1><p ' + e +
-      ">エントリーと決済を記録するだけで、成績を様々な角度から分析することができます。さらに自分のNGルールを決めておけば、エントリー画面で自動で判定します。</p>" +
-      '<div class="hs" role="group" aria-label="アプリの画面" style="margin:4px -18px 0;padding:4px 18px 10px">' +
-      [["home", "カレンダーで損益を見る", "ホーム画面のカレンダー"], ["check", "NGルールを自動で判定", "エントリー画面のNGルール判定"], ["stats", "成績をグラフで見る", "成績画面の損益グラフ"]].map(h =>
-        '<figure style="width:min(224px,72%)"><div class="ph"><img src="' + introHero[h[0]] + '" alt="' + h[2] + '" width="390" height="680" loading="eager" decoding="async"></div><figcaption>' + h[1] + "</figcaption></figure>").join("") +
-      "</div></div>";
-    a += blk('<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>', "成績を細かくチェックできる",
-      "<p " + e + ">通貨ペア・手法・感情はもちろん、自分で自由にタグをつけることもできて、しかもそのタグごとの勝率や損益も記録できるんです。</p>" +
-      mock(cap() + '<div class="chips" role="group" aria-label="分け方">' +
-        dims.map(d => '<button type="button" class="chip solid" style="height:36px;padding:0 14px" data-a="ip.dim" data-v="' + d[0] + '"' + X(introDim === d[0]) + ">" + d[1] + "</button>").join("") + "</div>" + tbl));
-    a += blk('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>', "自分のNGルールを決められる",
-      "<p " + e + ">エントリー画面でNGルールに当たっていないかを自動で判定します。たとえばこんなルールを設定できるんです。</p>" +
-      eg("max3", "「1日3回まで」", "ポジポジ病を防ぎます。1日4回以上はエントリーしないと決めておきます。") +
-      eg("after", "「負けた後30分は入らない」", "取り返したい気持ちで続けて入ってしまうのを防ぎます。") +
-      mock(cap() + '<div aria-hidden="true">' + ngcard + "</div>") +
-      "<p " + e + ">頭ではわかっているのにやめられない。そんな行動を矯正できる可能性があります。</p>");
-    a += blk('<path d="M12 3a6 6 0 0 0-4 10.5V17h8v-3.5A6 6 0 0 0 12 3z"/><path d="M9 21h6"/>', "NGルールごとの成績も見られる",
-      "<p " + e + ">「このルールを破ると負けやすい」と思っていても、実際の成績は意外とわからないものです。NGルールごとに守ったときと守らなかったときの損益を比較できるので、思い込みではなく客観的な数値として見ることができます。</p>" +
-      mock(cap() + '<div aria-hidden="true" style="display:flex;flex-direction:column;gap:8px">' +
-        ngCmp("revenge", "取り返したいときは入らない", ngSampleItems, { style: ";pointer-events:none", anim: !0 }) + "</div>"));
-    a += '<p class="fine">このアプリは記録・振り返りをするためのものであり、投資の助言をしたり、将来の成績や利益を保証したりするものではありません。実効レバレッジとロスカットの価格は概算です。</p></main>';
-    return a + (t ? st('<button type="button" class="btn sec" data-a="back">戻る</button>', {
-      tab: ""
-    }) : st('<button type="button" class="btn pri press" data-a="go" data-v="onb">はじめる</button>', {
-      nav: !1,
-      ad: !1
-    }))
+      ">MT5の約定履歴のスクリーンショットを取り込むだけで、取引が自動で記録されます。取引ごとに手法を付けておくと、手法・通貨ペア・タグなど、いろいろな角度から成績を分析できます。</p></div>";
+    a += '<p class="fine">このアプリは記録・振り返りをするためのものであり、投資の助言をしたり、将来の成績や利益を保証したりするものではありません。</p></main>';
+    return a + (t ? st('<button type="button" class="btn sec" data-a="back">戻る</button>', { tab: "" }) : st('<button type="button" class="btn pri press" data-a="go" data-v="onb">はじめる</button>', { nav: !1, ad: !1 }))
   };
 
   /* 感情(旧: 感情): 手法と同じく、名前の変更・記録画面に出すかどうか・追加ができる。
@@ -4926,7 +4967,7 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       if (!D) cells += '<span class="cd' + we + td + '"><span class="dn">' + d + "</span></span>";
       else {
         const vv = val(D);
-        cells += '<button type="button" class="cd' + we + td + (ds === sel ? " sel" : "") + '" style="background:' + heat(vv) + '" data-a="ss.day" data-v="' + ds + '"' + X(ds === sel) +
+        cells += '<button type="button" class="cd' + we + td + (ds === sel ? " sel" : "") + '" data-a="ss.day" data-v="' + ds + '"' + X(ds === sel) +
           ' aria-label="' + mm + "月" + d + "日 " + D.n + "回 " + (yen ? zt(D.yen) : j(D.pips)) + (ds === best && vv > 0 ? " 最も利益の多い日" : "") + '">' +
           (ds === best && vv > 0 ? crown : "") + '<span class="dn">' + d + '</span><span class="dv ' + (vv > 0 ? "p" : vv < 0 ? "m" : "") + '">' + txt(D) + "</span></button>"
       }
@@ -4955,131 +4996,445 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       })(),
       wl = plus + minus ? '<div style="padding:0 12px;display:flex;flex-direction:column;gap:5px"><div aria-hidden="true" style="display:flex;gap:3px;height:8px;border-radius:4px;overflow:hidden">' +
         (plus ? '<span style="flex:' + plus + ';background:#1D4ED8"></span>' : "") + (minus ? '<span style="flex:' + minus + ';background:#B83B0A"></span>' : "") +
-        '</div><div class="hrow num" style="font-size:12px;color:var(--sub)"><span>プラスの日 <b style="font-size:14px;color:var(--gain)">' + plus +
-        '</b>日</span><span style="margin-left:auto">マイナスの日 <b style="font-size:14px;color:var(--loss)">' + minus + "</b>日</span></div></div>" : "";
+        "</div></div>" : "";
     return '<div style="display:flex;flex-direction:column;gap:12px"><div class="hrow" style="gap:0;padding:0 2px">' +
       '<button type="button" class="ib" data-a="ss.cal" data-v="' + (o > 0 ? months[o - 1] : "") + '"' + (o <= 0 ? ' disabled style="color:var(--gray2)"' : "") + ' aria-label="前の月">' + z.back(20) + "</button>" +
       '<b style="font-size:16px;white-space:nowrap">' + yy + "年" + mm + "月</b>" +
       '<button type="button" class="ib" data-a="ss.cal" data-v="' + (o < months.length - 1 ? months[o + 1] : "") + '"' + (o >= months.length - 1 ? ' disabled style="color:var(--gray2)"' : "") + ' aria-label="次の月">' + z.next(20) + "</button>" +
       '<div class="r" style="padding-right:6px">' + Et([["yen", "円"], ["pips", "pips"]], v.tUnit, "ss.tunit", "sm") + "</div></div>" +
-      '<div style="padding:0 12px;display:flex;align-items:flex-end;gap:10px"><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;font-weight:700;color:var(--sub)">' + mm + "月の損益 ・ " + tot[0] + '回</span><b class="num ' + I(T) +
+      '<div style="padding:0 12px;display:flex;align-items:flex-end;gap:10px"><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><b class="num ' + I(T) +
       '" style="font-size:32px;font-weight:800;line-height:1.15;letter-spacing:-.01em;white-space:nowrap">' + big(yen ? zt(tot[1]) : j(tot[2])) + "</b></div>" + spark + "</div>" + wl +
       '<div class="mc" style="grid-template-columns:' + cols.split(" ").map(c => "minmax(0," + c + ")").join(" ") + '">' +
       ["日", "月", "火", "水", "木", "金", "土"].map((n, k) => '<span class="wh' + (k === 0 || k === 6 ? " we" : "") + '">' + n + "</span>").join("") + cells + "</div>" + (A ?
         '<div class="empty" style="display:flex;flex-direction:column;gap:2px;color:var(--ink);margin:0 4px"><div class="hrow" style="align-items:baseline;gap:8px;flex-wrap:wrap"><b style="font-size:15px">' +
         cs(sel + "T00:00") + '</b><span style="font-size:13px;color:var(--muted)">' + A.n + '回</span><b class="r num ' + I(val(A)) + '" style="font-size:18px;font-weight:800">' +
         (yen ? zt(A.yen) : j(A.pips)) + '</b></div><div class="hrow"><span class="num" style="font-size:13px;color:var(--sub)">' + (yen ? j(A.pips) : zt(A.yen)) +
-        '</span><button type="button" class="link r" data-a="ss.toHome" data-v="' + sel + '" style="font-size:14px">この日の取引を見る</button></div></div>' :
+        '</span></div></div>' :
         '<div class="empty" style="margin:0 4px">この月には、取引がありません</div>') + "</div>"
   };
   const homeBase = U.home;
-  /* 今日のカード: 今日のエントリー回数・損益・NGルールに当たった回数 */
-  const fxTodayCard = (closed, opens, today) => {
-    const rules = at(),
-      ent = closed.concat(opens).filter(A => ot(A.entryAt) === today).sort((a, c) => a.entryAt < c.entryAt ? -1 : 1),
-      done = closed.filter(A => ot(A.close.at) === today),
-      yen = v.tUnit !== "pips",
-      sy = done.reduce((a, A) => a + (A.yen || 0), 0),
-      sp = done.reduce((a, A) => a + A.pips, 0),
-      hit = rules.length ? ent.filter(A => rules.some(r => At(r, A) === !0)).length : 0,
-      plt = yen ? zt(sy) : j(sp),
-      dot = A => A.status !== "closed" ? '<span class="tdot" title="保有中" style="border:2px solid var(--gray)"></span>' :
-        '<span class="tdot" style="background:' + (A.pips > 0 ? "#1D4ED8" : A.pips < 0 ? "#B83B0A" : "var(--gray2)") + '"></span>',
-      shield = H('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>' + (hit ? '<path d="M12 8v5M12 16.5v.5"/>' : '<path d="M8.5 12l2.5 2.5 4.5-5"/>'), 22, 2.2),
-      sep = ";border-left:1px solid var(--line2)";
-    return '<section class="grp" aria-labelledby="h-today"><div class="glab"><h2 id="h-today">今日</h2><span class="r num">' + cs(today + "T00:00") + "</span></div>" +
-      '<div class="card" id="h-todaycard" style="flex-direction:row;gap:0;padding:14px 2px;align-items:stretch">' +
-      '<div style="flex:1.5;min-width:0;display:flex;flex-direction:column;gap:3px;padding:2px 14px"><span style="font-size:12px;color:var(--sub)">損益</span>' +
-      (done.length ? '<b class="num ' + I(yen ? sy : sp) + '" id="td-pl" style="font-size:' + (plt.length > 10 ? 18 : 22) + 'px;white-space:nowrap">' + plt + '</b><span class="num" style="font-size:12px;color:var(--sub);white-space:nowrap">' +
-        (yen ? j(sp) : zt(sy)) + "</span>" : '<b class="num" id="td-pl" style="font-size:22px;color:var(--gray2)">—</b><span style="font-size:12px;color:var(--sub)">決済はまだです</span>') + "</div>" +
-      '<div style="flex:1.3;min-width:0;display:flex;flex-direction:column;gap:4px;padding:2px 12px' + sep + '"><span style="font-size:12px;color:var(--sub)">エントリー</span>' +
-      '<div class="hrow" style="gap:8px;flex-wrap:wrap"><span style="white-space:nowrap"><b class="num" id="td-n" style="font-size:22px">' + ent.length + '</b><span style="font-size:12px">回</span></span>' +
-      (ent.length ? '<span style="display:flex;flex-wrap:wrap;gap:4px">' + ent.map(dot).join("") + "</span>" : "") + "</div>" +
-      (ent.length ? '<span style="font-size:11px;color:var(--sub);white-space:nowrap">' + [["勝ち", ent.filter(A => A.status === "closed" && A.pips > 0).length], ["負け", ent.filter(A => A.status === "closed" && A.pips < 0).length], ["保有中", ent.filter(A => A.status !== "closed").length]]
-        .filter(x => x[1]).map(x => x[0] + x[1]).join("・") + "</span>" : '<span style="font-size:12px;color:var(--sub)">まだありません</span>') + "</div>" +
-      (rules.length ? '<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;padding:2px 14px' + sep + '"><span style="font-size:12px;color:var(--sub)">NG当たり</span><div class="hrow" style="gap:4px;color:' +
-        (hit ? "var(--loss)" : "var(--pri)") + '">' + shield + '<b class="num" id="td-ng" style="font-size:20px">' + hit + "</b><span style=\"font-size:12px\">回</span></div></div>" :
-        '<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;padding:2px 14px' + sep + '"><span style="font-size:12px;color:var(--sub)">NGルール</span><button type="button" class="link" id="td-ng" data-a="go" data-v="rules" style="font-size:14px;text-align:left;padding:0">選ぶ</button></div>') +
-      "</div></section>"
-  };
-  /* 今月のNGルール: ルールごとの「守った/当たった」回数(今月に決済した取引) */
-  const fxNgMonthCard = (closed, mon) => {
-    const rules = at(),
-      yen = v.tUnit !== "pips",
-      ms = closed.filter(A => ot(A.close.at).slice(0, 7) === mon);
-    let h = '<section class="grp" aria-labelledby="h-ngm"><div class="glab"><h2 id="h-ngm">今月のNGルール</h2><button type="button" class="glink" data-a="go" data-v="rules">NGルールへ' + z.next(14) +
-      '</button></div><div class="card" id="h-ngmcard" style="padding:12px 16px 4px;gap:0">';
-    if (!rules.length) return h.replace('padding:12px 16px 4px', 'padding:2px 16px') + '<button type="button" class="navrow" data-a="go" data-v="rules" style="border-bottom:0"><span style="min-width:0">ルールを選ぶ</span><span class="r">' + z.next(16) + "</span></button></div></section>";
-    h += '<div class="hrow" style="gap:14px;font-size:12px;color:var(--sub);padding-bottom:4px"><span class="lg"><i style="background:#4E9C84"></i>守った</span><span class="lg"><i style="background:var(--loss)"></i>守らなかった</span><span class="r" style="font-size:12px">円の中は守れた割合</span></div>';
-    rules.forEach(r => {
-      const kt = ms.filter(A => At(r, A) === !1),
-        bt = ms.filter(A => At(r, A) === !0),
-        k = kt.length, d = bt.length, n = k + d,
-        pc = n ? Math.round(k / n * 100) : 0,
-        cost = yen ? bt.reduce((a, A) => a + (A.yen || 0), 0) : bt.reduce((a, A) => a + A.pips, 0),
-        ring = n ? '<div class="ring2" role="img" aria-label="守れた割合 ' + pc + '%" style="background:conic-gradient(#4E9C84 0 ' + pc + "%, var(--loss) " + pc + '% 100%)"><span>' + pc + "<small>%</small></span></div>" :
-          '<div class="ring2" role="img" aria-label="対象の取引なし" style="background:var(--seg)"><span style="color:var(--gray)">—</span></div>';
-      h += '<div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line2)">' + ring +
-        '<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px"><span style="font-size:14px;line-height:1.4;font-weight:700">' + St[r].name + "</span>" +
-        (d ? '<span style="font-size:13px;color:var(--ink2)">守らなかった <b class="num ngh loss" data-r="' + r + '" style="font-size:15px;color:var(--loss)">' + d + '</b>回 <span style="color:var(--sub)">→</span> <b class="num ' + I(cost) +
-          '" style="font-size:15px;white-space:nowrap">' + (yen ? zt(cost) : j(cost)) + "</b></span>" :
-          '<span style="font-size:13px;color:' + (n ? "var(--pri-d)" : "var(--sub)") + '">' + (n ? "今月はすべて守れています(" + k + "回)" : "今月はまだ対象の取引がありません") + "</span>") +
-        '<span class="num ngk" data-r="' + r + '" hidden>' + k + "</span></div></div>"
-    });
-    return h + "</div></section>"
-  };
   U.home = t => {
-    const closed = ht(),
-      opens = Ke();
-    if (!closed.length && !opens.length) return homeBase(t);
-    const today = dt().slice(0, 10);
-    let cal = "",
-      list = "";
-    if (closed.length) {
-      const byDay = {};
-      closed.forEach(A => {
-        const D = ot(A.close.at),
-          M = byDay[D] = byDay[D] || { ds: D, n: 0, yen: 0, pips: 0, w: 0 };
-        M.n++, M.yen += A.yen || 0, M.pips += A.pips, A.pips > 0 && M.w++
-      });
-      const days = Object.keys(byDay).sort().map(k => byDay[k]),
-        first = days[0].ds;
-      cal = '<section class="card lv1" aria-label="損益カレンダー" style="gap:12px;padding:12px 8px 14px">' + calHtml(days, first < today ? first : today, today, v.tUnit !== "pips") + "</section>";
-      const day = calSelOut,
-        dayTr = closed.filter(A => ot(A.close.at) === day).sort((a, c) => a.close.at < c.close.at ? 1 : a.close.at > c.close.at ? -1 : 0);
+    const closed = ht();
+    const take = mt5Take();
+    if (!closed.length) return pt("ホーム", { big: !0 }) + '<main class="body">' + balCard() + '<div class="card" style="gap:14px"><span style="font-size:15px;line-height:1.7">決済まで終わった取引は、まだありません。</span>' + take +
+      (T.prefs.sample || _().trades.length ? "" : '<button type="button" class="btn ghost" data-a="sampleOn">見本のデータで画面を見る</button>') + "</div></main>" + st("", { tab: "home" });
+    const today = dt().slice(0, 10), byDay = {};
+    closed.forEach(A => {
+      const D = ot(A.close.at),
+        M = byDay[D] = byDay[D] || { ds: D, n: 0, yen: 0, pips: 0, w: 0 };
+      M.n++, M.yen += A.yen || 0, M.pips += A.pips, A.pips > 0 && M.w++
+    });
+    const days = Object.keys(byDay).sort().map(k => byDay[k]),
+      first = days[0].ds,
+      cal = '<section class="card lv1" aria-label="損益カレンダー" style="gap:12px;padding:12px 8px 14px">' + calHtml(days, first < today ? first : today, today, v.tUnit !== "pips") + "</section>",
+      day = calSelOut,
+      dayTr = closed.filter(A => ot(A.close.at) === day).sort((a, c) => a.close.at < c.close.at ? 1 : a.close.at > c.close.at ? -1 : 0),
       list = day && dayTr.length ? '<section class="grp" aria-labelledby="h-day"><div class="glab"><h2 id="h-day">' + cs(day + "T00:00") + 'の取引</h2><span class="r num">' + dayTr.length +
-        '回</span></div><div class="tlist">' + dayTr.map(A => la(A).replace('class="card tight"', 'class="card tight" style="box-shadow:inset 4px 0 0 ' + (A.pips > 0 ? "#1D4ED8" : A.pips < 0 ? "#B83B0A" : "var(--gray2)") + '"')).join("") + "</div></section>" : ""
-    }
-    const posBar = o => {
-      const p = q(o.entry), sl = q(o.sl), tp = q(o.tp), u = ie(o.pair), dd = oe(o.side),
-        rs = sl > 0 ? (sl - p) * dd / u : NaN,
-        rw = tp > 0 ? (tp - p) * dd / u : NaN;
-      if (!(p > 0) || rs >= 0 || rw <= 0) return "";
-      const L = isFinite(rs) ? -rs : isFinite(rw) ? rw : 1, R = isFinite(rw) ? rw : L,
-        pos = (L / (L + R) * 100).toFixed(1),
-        seg = (fl, c, ok, side) => '<span style="flex:' + fl + ";" + (ok ? "background:" + c : "background:repeating-linear-gradient(90deg,var(--gray2) 0 4px,transparent 4px 8px)") + ";border-radius:" + (side ? "0 5px 5px 0" : "5px 0 0 5px") + '"></span>',
-        pp = n => (n > 0 ? "+" : "−") + Math.abs(n).toFixed(1) + " pips";
-      return '<div style="display:flex;flex-direction:column;gap:6px"><div class="hrow num" style="font-size:12px;color:var(--sub)"><span>損切り <b style="font-size:14px;color:var(--ink)">' + (isFinite(rs) ? f(o.sl) : "なし") +
-        '</b></span><span style="margin-left:auto">利確 <b style="font-size:14px;color:var(--ink)">' + (isFinite(rw) ? f(o.tp) : "なし") + "</b></span></div>" +
-        '<div aria-hidden="true" style="position:relative;display:flex;height:10px;margin:4px 0">' + seg(L, "#B83B0A", isFinite(rs), 0) + seg(R, "#1D4ED8", isFinite(rw), 1) +
-        '<i style="position:absolute;left:calc(' + pos + '% - 9px);top:-4px;width:18px;height:18px;border-radius:9px;background:#fff;border:3px solid var(--ink);box-sizing:border-box"></i></div>' +
-        '<div class="hrow num" style="font-size:13px;font-weight:700;gap:6px"><span style="white-space:nowrap;color:' + (isFinite(rs) ? "var(--loss)" : "var(--gray)") + '">' + (isFinite(rs) ? pp(rs) : "損切り未設定") +
-        '</span><span style="margin-left:auto;white-space:nowrap;color:' + (isFinite(rw) ? "var(--gain)" : "var(--gray)") + '">' + (isFinite(rw) ? pp(rw) : "利確未設定") +
-        '</span></div><div class="num" style="text-align:center;font-size:12px;color:var(--sub)">エントリー ' + f(o.entry) + (isFinite(rs) && isFinite(rw) ? " ・ 損益比 1:" + (rw / -rs).toFixed(1) : "") + "</div></div>"
-    };
-    const open = opens.length ? '<section class="grp" aria-labelledby="h-open"><div class="glab"><h2 id="h-open">保有中</h2><span class="r num">' + opens.length + "件</span></div>" +
-      '<div style="display:flex;flex-direction:column;gap:10px">' + opens.map(o => '<div class="card" style="gap:14px"><div class="hrow">' + Qt(o.side) +
-        '<span class="pairname" style="font-size:18px">' + f(o.pair) + '</span><span class="lotv">' + f(o.lot) + ' lot</span><span class="r num" style="font-size:13px;color:var(--sub)">' + Dt(o.entryAt) +
-        '</span></div>' + (posBar(o) || '<div class="trio"><div><span class="k">エントリー</span><span class="v">' + f(o.entry) + '</span></div><div><span class="k">損切り</span><span class="v">' + (o.sl ? f(o.sl) : "—") +
-        '</span></div><div><span class="k">利確</span><span class="v">' + (o.tp ? f(o.tp) : "—") + '</span></div></div>') + '<button type="button" class="btn pri press sm" data-a="closeOpen" data-v="' + f(o.id) +
-        '">決済を記録</button></div>').join("") + "</div></section>" : "";
-    return pt("ホーム", { big: !0 }) + '<main class="body hv2">' + cal + open + fxTodayCard(closed, opens, today) + fxNgMonthCard(closed, today.slice(0, 7)) + list + "</main>" + st("", { tab: "home" })
+        '回</span></div><div class="tlist">' + dayTr.map(A => la(A).replace('class="card tight"', 'class="card tight" style="box-shadow:inset 4px 0 0 ' + (A.pips > 0 ? "#1D4ED8" : A.pips < 0 ? "#B83B0A" : "var(--gray2)") + '"')).join("") + "</div></section>" : "";
+    return pt("ホーム", { big: !0 }) + '<main class="body hv2">' + balCard() + cal + list + "</main>" + st("", { tab: "home" })
   };
   m["ss.toHome"] = t => {
     v.calSel = t, b();
     const el = document.getElementById("h-day");
     el && el.scrollIntoView && el.scrollIntoView({ block: "start" })
   };
+
+  const mt5Known = () => Qs.concat($s, te, fxExtra.filter(p => p.indexOf("/") > 0));
+  const mt5Offset = () => {
+    const o = F().mt5Offset;
+    return typeof o == "number" ? o : 9
+  };
+  const mt5Local = ts => {
+    const x = new Date(ts + "Z");
+    return new Date(x.getTime() + mt5Offset() * 36e5).toISOString().slice(0, 16)
+  };
+  const mt5Sig = t => [t.pair, t.side, Number(t.lot), Number(t.entry), Number(t.close && t.close.price)].join("|");
+  let imp = { busy: !1, msg: "", deals: [], bad: [], unknown: [], positions: 0, files: 0, forced: {}, error: "" };
+  const impReset = () => {
+    imp = { busy: !1, msg: "", deals: [], bad: [], unknown: [], positions: 0, files: 0, forced: {}, error: "" }
+  };
+  const impPlan = () => mt5Match(imp.deals, T.real.trades, mt5Offset(), F().lotUnits, imp.forced);
+
+  let ocrLoad = null;
+  const mt5Script = () => window.Tesseract ? Promise.resolve() : ocrLoad || (ocrLoad = new Promise((ok, ng) => {
+    const s = document.createElement("script");
+    s.src = "ocr/tesseract.min.js", s.onload = () => ok(), s.onerror = () => {
+      ocrLoad = null, s.remove(), ng(new Error("load"))
+    }, document.head.appendChild(s)
+  }));
+  /* 黒い画面の色文字も残るように、明るさは RGB の最大値で見て白黒にする */
+  const mt5Image = file => new Promise((ok, ng) => {
+    const url = URL.createObjectURL(file), img = new Image;
+    img.onload = () => {
+      const k = img.naturalWidth < 1100 ? 1179 / img.naturalWidth : 1,
+        c = document.createElement("canvas");
+      c.width = Math.round(img.naturalWidth * k), c.height = Math.round(img.naturalHeight * k);
+      const g = c.getContext("2d");
+      g.drawImage(img, 0, 0, c.width, c.height), URL.revokeObjectURL(url);
+      const d = g.getImageData(0, 0, c.width, c.height), p = d.data;
+      let sum = 0;
+      for (let i = 0; i < p.length; i += 4) sum += Math.max(p[i], p[i + 1], p[i + 2]);
+      const dark = sum / (p.length / 4) < 128;
+      for (let i = 0; i < p.length; i += 4) {
+        const v = dark ? Math.max(p[i], p[i + 1], p[i + 2]) : Math.min(p[i], p[i + 1], p[i + 2]),
+          w = (dark ? v > 85 : v < 170) ? 0 : 255;
+        p[i] = p[i + 1] = p[i + 2] = w
+      }
+      g.putImageData(d, 0, 0), ok(c)
+    }, img.onerror = () => {
+      URL.revokeObjectURL(url), ng(new Error("image"))
+    }, img.src = url
+  });
+  const mt5Read = async files => {
+    imp.busy = !0, imp.error = "", imp.msg = "読み取りの準備をしています(初回は少し時間がかかります)", b();
+    let worker = null;
+    try {
+      await mt5Script();
+      const base = new URL("ocr/", location.href).href;
+      worker = await window.Tesseract.createWorker("eng", 1, { workerPath: base + "worker.min.js", corePath: base.slice(0, -1), langPath: base.slice(0, -1), workerBlobURL: !1 });
+      await worker.setParameters({ tessedit_pageseg_mode: "6" });
+      for (let i = 0; i < files.length; i++) {
+        imp.msg = "読み取り中 " + (i + 1) + " / " + files.length + "枚", b();
+        const img = await mt5Image(files[i]),
+          res = await worker.recognize(img),
+          p = mt5Parse(res.data.lines.map(l => ({ text: l.text, y: l.bbox.y0 })), mt5Known(), img.width * .1);
+        imp.deals = imp.deals.concat(p.deals), imp.bad = imp.bad.concat(p.bad), imp.unknown = imp.unknown.concat(p.unknown), imp.positions += p.positions, imp.files++
+      }
+    } catch (e) {
+      console.error(e), imp.error = "読み取れませんでした。通信できる場所で、もう一度選んでください。"
+    }
+    try {
+      worker && await worker.terminate()
+    } catch {}
+    imp.busy = !1, b()
+  };
+
+  const mt5Make = (pair, side, lot, price, ts, key) => ({
+    id: ps(), status: "open", mode: "after", pair: pair, side: side, lot: String(lot), entry: String(price), sl: "", tp: "",
+    entryAt: mt5Local(ts), method: "", mood: "", conf: "", memo: "", imgs: [], hits: [], ftags: [], checked: !1,
+    mt5: { in: key, ts: ts }
+  });
+  /* TPに決済価格を入れる設定の手法で、プラスで終わった取引は、決済価格をTPにする(入っていないときだけ) */
+  const tpAuto = t => {
+    const g = F().tags.filter(a => a.id === t.method)[0];
+    return !!(g && g.tp && t.status === "closed" && t.close && t.pips > 0 && (t.tp === "" || t.tp == null) && (t.tp = String(t.close.price), t.tpAuto = !0))
+  };
+  const mt5Close = (t, out) => {
+    t.status = "closed", t.close = { how: "other", price: out.price, at: mt5Local(out.ts), reason: "", mood: "", memo: "", imgs: [] };
+    t.mt5 = Object.assign({}, t.mt5, { out: out.key }), t.bk = { sig: mt5Sig(t), yen: out.profit }, re(t), tpAuto(t)
+  };
+  const mt5Apply = () => {
+    const plan = impPlan(), list = T.real.trades, fromDeal = {}, touched = [];
+    imp.deals.forEach(d => { fromDeal[d.key] = d });
+    const rest = {};
+    plan.pool.forEach(p => { rest[p.id] = p.vol });
+    plan.sets.forEach(s => {
+      const p = s.from, o = s.out, full = rest[p.id] - o.vol <= 1e-9;
+      rest[p.id] = Math.round((rest[p.id] - o.vol) * 1e4) / 1e4;
+      let t = p.trade && list.filter(x => x.id === p.trade)[0];
+      if (t && !full) {
+        const part = Object.assign({}, t, { id: ps(), lot: String(o.vol), ftags: (t.ftags || []).slice(), imgs: [] });
+        t.lot = String(rest[p.id]), t = part, list.push(t)
+      } else if (!t) t = mt5Make(p.pair, p.side, o.vol, p.price, p.ts, p.deal), list.push(t);
+      mt5Close(t, o), touched.push(t)
+    });
+    plan.opens.forEach(p => {
+      const t = mt5Make(p.pair, p.side, p.vol, p.price, p.ts, p.deal);
+      list.push(t), touched.push(t)
+    });
+    touched.forEach(t => {
+      F().pairs.indexOf(t.pair) < 0 && (F().pairs = F().pairs.concat([t.pair]))
+    });
+    touched.forEach(t => {
+      t.hits = at().filter(r => At(r, t) === !0)
+    });
+    npScan(list);
+    return plan
+  };
+
+  const mt5Price = (pair, v) => f(String(v));
+  const mt5When = ts => Dt(mt5Local(ts));
+  const mt5Row = (side, pair, lot, a, bb, yen) => '<div class="hrow" style="gap:8px">' + Qt(side, !0) + '<b style="font-size:16px">' + f(pair) + '</b><span class="lotv" style="font-size:13px">' + f(String(lot)) +
+    ' lot</span><span class="r num ' + I(yen || 0) + '" style="font-size:16px;font-weight:700;white-space:nowrap">' + (yen === null ? '<span style="color:var(--sub);font-size:13px">保有中</span>' : zt(yen)) +
+    '</span></div><div class="num" style="font-size:13px;color:var(--sub);line-height:1.7">開始 ' + a + (bb ? "<br>決済 " + bb : "") + "</div>";
+  const mt5Pick = label => '<label class="btn pri press" style="display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer">' + z.img(20) + "<span>" + label +
+    '</span><input type="file" accept="image/*" multiple data-in="mt5.files" style="display:none"></label>';
+
+  U.mt5 = () => {
+    let h = pt("スクショから取り込む", { back: !0, settings: !1 }) + '<main class="body">';
+    if (imp.busy) return h + '<div class="card" role="status" style="font-size:15px">' + f(imp.msg) + "</div></main>" + st("", { nav: !1 });
+    const plan = impPlan(), n = plan.sets.length + plan.opens.length;
+    imp.error && (h += '<div class="err" role="alert">' + imp.error + "</div>");
+    h += mt5Pick(imp.files ? "スクショを追加する" : "スクショを選ぶ");
+    if (imp.files) {
+      if (!imp.deals.length && imp.positions) h += '<div class="err" role="alert">これは「ポジション」の画面のようです。上の切り替えで「約定」を選んで撮り直してください。</div>';
+      else if (!n && !plan.unmatched.length) h += '<div class="notice">' + (imp.deals.length ? "新しい取引はありません(取り込み済みです)。" : "約定の行を読み取れませんでした。") + "</div>";
+      plan.sets.forEach(s => {
+        h += '<div class="card tight"' + (s.ask ? ' style="box-shadow:inset 4px 0 0 var(--loss)"' : "") + ">" + mt5Row(s.from.side, s.out.pair, s.out.vol, f(s.from.price) + " ・ " + mt5When(s.from.ts), f(s.out.price) + " ・ " + mt5When(s.out.ts), s.out.profit);
+        s.ask && (h += '<label style="font-size:13px;font-weight:700;color:var(--loss)">開始の候補が複数あります。確かめてください<select class="in" data-in="mt5.choose" data-k="' + f(s.out.key) + '">' +
+          s.options.map(p => '<option value="' + f(p.id) + '"' + (p.id === s.from.id ? " selected" : "") + ">" + f(p.price) + " ・ " + mt5When(p.ts) + "</option>").join("") + "</select></label>");
+        h += "</div>"
+      });
+      plan.opens.forEach(p => {
+        h += '<div class="card tight">' + mt5Row(p.side, p.pair, p.vol, f(p.price) + " ・ " + mt5When(p.ts), "", null) + "</div>"
+      });
+      if (plan.unmatched.length) h += '<div class="notice" style="line-height:1.7"><b>開始(in)が写っていない決済が' + plan.unmatched.length + "件あります。</b>この分はまだ取り込みません。上にスクロールして撮ったスクショを追加してください。<br>" +
+        plan.unmatched.map(o => '<span class="num" style="font-size:13px">' + f(o.pair) + " " + o.vol + " lot ・ " + zt(o.profit) + " ・ " + mt5When(o.ts) + "</span>").join("<br>") + "</div>";
+      const seen = {};
+      imp.deals.forEach(d => { seen[d.ts + "|" + d.price] = 1 });
+      const lost = imp.bad.filter((k, i) => !seen[k] && imp.bad.indexOf(k) === i).length;
+      lost && (h += '<div class="notice">読み取れなかった行が' + lost + "件あります(画面の上のボタンに隠れた行など)。少しスクロールしたスクショを追加してください。</div>");
+      imp.unknown.length && (h += '<div class="notice">対応していない銘柄は読み飛ばしました: ' + f(imp.unknown.filter((k, i) => imp.unknown.indexOf(k) === i).join("、")) + "</div>")
+    }
+    return h += "</main>", h + st(n ? '<button type="button" class="btn pri press" data-a="mt5.save">' + n + "件を保存する</button>" : "", { nav: !1, ad: !1 })
+  };
+  /* ボタンを押すと、すぐに写真ライブラリ(ファイル選択)が開く。選ぶと読み取り画面に移って読み取りを始める */
+  const mt5Take = () => '<label class="btn pri press sm" style="display:flex;align-items:center;justify-content:center;cursor:pointer">約定スクショから取り込む<input type="file" accept="image/*" multiple data-in="mt5.start" style="display:none"></label>';
+  J["mt5.start"] = (files, el) => {
+    const list = Array.prototype.slice.call(files || []);
+    el.value = "";
+    if (!list.length || imp.busy) return;
+    T.prefs.sample && (T.prefs.sample = !1, Ss(), C()), impReset(), tt("mt5"), mt5Read(list)
+  };
+  m["mt5.open"] = () => {
+    T.prefs.sample && (T.prefs.sample = !1, Ss(), C()), impReset(), tt("mt5")
+  };
+  J["mt5.files"] = (files, el) => {
+    const list = Array.prototype.slice.call(files || []);
+    el.value = "", list.length && !imp.busy && mt5Read(list)
+  };
+  J["mt5.choose"] = (v, el) => {
+    imp.forced[el.getAttribute("data-k")] = v, b()
+  };
+  J["mt5.offset"] = v => {
+    F().mt5Offset = Number(v), C(), b()
+  };
+  /* ---- ナンピンのまとめ ----
+     同じ銘柄・同じ向きで、決済が同じ秒、あとから入った方のエントリー価格が不利(買いなら安い・売りなら高い)なものを、
+     先に入った方(親)の1取引にまとめる。元の取引は legs に残してあるので、あとで解除できる。
+     損益は合計、エントリー価格はロットで平均、pipsはその平均エントリー価格から計算する。 */
+  const np = { open: "" };
+  const npCl = t => JSON.parse(JSON.stringify(t));
+  const npTs = (t, k) => { const v = t.mt5 && t.mt5[k]; return v ? String(v).split("|")[1] || "" : "" };
+  const npDec = s => (String(s).split(".")[1] || "").length;
+  const npYen = t => t.bk && typeof t.bk.yen === "number" ? t.bk.yen : t.yen || 0;
+  const npOk = t => !!(t.status === "closed" && t.close && t.mt5 && t.mt5.in && t.mt5.out && npTs(t, "in") && npTs(t, "out"));
+  const npFirst = t => t.legs ? t.legs[0] : t;
+  const npBuild = (p, legs) => {
+    const cur = { method: p.method, ftags: p.ftags, memo: p.memo, imgs: p.imgs, checked: p.checked, tp: p.tp, tpAuto: p.tpAuto, sl: p.sl };
+    Object.keys(p).forEach(k => { delete p[k] });
+    Object.assign(p, npCl(legs[0]));
+    Object.keys(cur).forEach(k => { cur[k] !== undefined && (p[k] = cur[k]) });
+    delete p.nanOff;
+    const lots = legs.map(l => Number(l.lot)), sum = lots.reduce((a, b) => a + b, 0);
+    const avg = g => legs.reduce((s, l, i) => s + Number(g(l)) * lots[i], 0) / sum;
+    const dec = g => Math.max.apply(null, legs.map(l => npDec(g(l))));
+    p.legs = legs;
+    p.lot = String(Math.round(sum * 1e4) / 1e4);
+    p.entry = avg(l => l.entry).toFixed(dec(l => l.entry));
+    p.close = Object.assign({}, p.close, { price: avg(l => l.close.price).toFixed(dec(l => l.close.price)) });
+    p.mt5 = Object.assign({}, p.mt5, { ins: legs.map(l => l.mt5.in), outs: legs.map(l => l.mt5.out) });
+    const tg = (p.ftags || []).slice();
+    legs.forEach(l => (l.ftags || []).forEach(a => { tg.indexOf(a) < 0 && tg.length < fxTagMax && tg.push(a) }));
+    p.ftags = tg;
+    !p.method && (p.method = (legs.filter(l => l.method)[0] || {}).method || "");
+    p.bk = { sig: mt5Sig(p), yen: legs.reduce((s, l) => s + npYen(l), 0) };
+    re(p), p.hits = at().filter(r => At(r, p) === !0), tpAuto(p)
+  };
+  const npMerge = (p, kids) => {
+    const list = T.real.trades;
+    let legs = p.legs ? p.legs.slice() : [npCl(p)];
+    kids.forEach(k => { legs = legs.concat(k.legs ? k.legs : [npCl(k)]) });
+    legs.sort((a, b) => npTs(a, "in") < npTs(b, "in") ? -1 : npTs(a, "in") > npTs(b, "in") ? 1 : 0);
+    kids.forEach(k => { const i = list.indexOf(k); i >= 0 && list.splice(i, 1) });
+    npBuild(p, legs)
+  };
+  const npSplit = p => {
+    if (!p.legs) return;
+    const list = T.real.trades, legs = p.legs, cur = { method: p.method, ftags: (p.ftags || []).slice() }, made = [];
+    Object.keys(p).forEach(k => { delete p[k] });
+    Object.assign(p, npCl(legs[0]), { method: cur.method || legs[0].method || "", ftags: cur.ftags.slice(), nanOff: !0 });
+    made.push(p);
+    legs.slice(1).forEach(l => {
+      const k = npCl(l);
+      k.nanOff = !0, k.method = cur.method || k.method || "", k.ftags = cur.ftags.slice(), list.push(k), made.push(k)
+    });
+    made.forEach(t => { t.hits = at().filter(r => At(r, t) === !0) })
+  };
+  const npWorse = (p, c) => p.side === "buy" ? Number(c.entry) < Number(p.entry) : Number(c.entry) > Number(p.entry);
+  const npScan = list => {
+    const grp = {};
+    list.forEach(t => {
+      if (!npOk(t) || t.nanOff) return;
+      const k = [t.pair, t.side, npTs(t, "out")].join("|");
+      (grp[k] = grp[k] || []).push(t)
+    });
+    let n = 0;
+    Object.keys(grp).forEach(k => {
+      const g = grp[k].sort((a, b) => npTs(a, "in") < npTs(b, "in") ? -1 : npTs(a, "in") > npTs(b, "in") ? 1 : 0), p = g[0], f0 = npFirst(p);
+      const kids = g.slice(1).filter(c => !c.legs && c.mt5.in !== f0.mt5.in && npTs(c, "in") > npTs(f0, "in") && npWorse(f0, c));
+      kids.length && (npMerge(p, kids), n++)
+    });
+    return n
+  };
+  const npCands = s => _().trades.filter(t => t !== s && !t.legs && npOk(t) && t.pair === s.pair && t.side === s.side &&
+    Math.abs(new Date(t.close.at) - new Date(s.close.at)) <= 3 * 864e5)
+    .sort((a, b) => Math.abs(new Date(a.close.at) - new Date(s.close.at)) - Math.abs(new Date(b.close.at) - new Date(s.close.at))).slice(0, 6);
+  const npLeg = (l, label) => '<div class="hrow num" style="gap:8px;font-size:13px"><span style="color:var(--sub);flex:none">' + label + '</span><span style="min-width:0;overflow-wrap:anywhere">' +
+    f(l.entry) + " ・ " + Fs(l.entryAt) + " ・ " + f(l.lot) + '</span><span class="r ' + I(l.yen) + '" style="font-weight:700;white-space:nowrap">' + zt(l.yen) + "</span></div>";
+  const npDetail = s => {
+    if (s.status !== "closed") return "";
+    if (s.legs) return '<section class="card" aria-labelledby="h-np" style="gap:10px"><h2 id="h-np" class="h2s">ナンピン(' + s.legs.length + '回)</h2>' +
+      s.legs.map((l, i) => npLeg(l, i ? "追加" + i : "最初")).join("") +
+      '<div class="hrow" style="border-top:1px solid var(--line2);padding-top:8px"><span style="font-size:12px;color:var(--sub);flex:1;min-width:0">合計で1回として数えます</span>' +
+      '<button type="button" class="link r" style="flex:none;white-space:nowrap" data-a="np.split" data-v="' + f(s.id) + '">ナンピンを解除</button></div></section>';
+    if (!npOk(s)) return "";
+    const open = np.open === s.id, c = open ? npCands(s) : [];
+    return '<section class="card" style="gap:8px"><div class="hrow"><span style="font-size:13px;color:var(--sub)">ナンピンの取引ですか？</span>' +
+      '<button type="button" class="link r" data-a="np.open" data-v="' + f(s.id) + '" aria-expanded="' + open + '">' + (open ? "閉じる" : "ほかの取引とまとめる") + "</button></div>" +
+      (open ? (c.length ? '<span style="font-size:12px;color:var(--sub)">同じ銘柄・同じ向きの、近い日の取引です。まとめる取引をえらんでください。</span>' +
+        c.map(t => '<div class="hrow" style="gap:8px">' + npLeg(t, "").replace('<span style="color:var(--sub);flex:none"></span>', "") +
+          '<button type="button" class="link" style="flex:none" data-a="np.join" data-id="' + f(s.id) + '" data-v="' + f(t.id) + '">まとめる</button></div>').join("") :
+        '<span style="font-size:13px;color:var(--sub)">まとめられる取引がありません。</span>') : "") + "</section>"
+  };
+  m["np.open"] = id => { np.open = np.open === id ? "" : id, b() };
+  m["np.split"] = id => {
+    const p = jt(id);
+    p && (npSplit(p), C(), b(), V("ナンピンを解除しました"))
+  };
+  m["np.join"] = (other, el) => {
+    const a = jt(el.getAttribute("data-id")), c = jt(other);
+    if (!a || !c) return;
+    const p = npTs(npFirst(a), "in") <= npTs(npFirst(c), "in") ? a : c;
+    npMerge(p, [p === a ? c : a]), np.open = "", C(), tt("detail", { id: p.id }, { replace: !0 }), V("ナンピンにまとめました")
+  };
+
+  m["mt5.save"] = () => {
+    const plan = mt5Apply(), n = plan.sets.length + plan.opens.length;
+    C(), impReset(), E.stack = [], tt("tagq", {}, { replace: !0 }), V(n + "件を保存しました")
+  };
+
+  /* BTC・原油・日経の pips の単位を変えたので、保存済みの取引を計算し直す(何度実行しても同じ結果) */
+  T.real.trades.forEach(t => {
+    t.status === "closed" && t.close && /^(XAU\/USD|BTC\/USD|USOIL|JP225)$/.test(t.pair) && (t.pips = is(t.pair, t.side, t.entry, t.close.price))
+  });
+
+  /* 前の版で別々に保存された取引も、ナンピンならまとめる(まとめたあとの解除は、もう一度まとめない) */
+  npScan(T.real.trades) && C();
+
+  /* ---- 手法付け待ち(最初の画面) ---- */
+  const tq = { draft: "", edit: !1, more: 20, undo: null, open: "", tdraft: "", tedit: !1, at: 0 };
+  const tqTags = () => {
+    const s = F(), hidden = s.tagHidden || [], seen = (s.tagList || []).slice();
+    fxTagList([]).forEach(a => { seen.indexOf(a) < 0 && seen.push(a) });
+    return seen.filter(a => hidden.indexOf(a) < 0)
+  };
+  const tqPanel = (t, tags) => {
+    const sel = t.ftags || [], full = sel.length >= fxTagMax, id = f(t.id);
+    /* 候補から外したタグでも、この取引に付いていれば並べて、押して外せるようにする */
+    const list = tq.tedit ? tags : tags.concat(sel.filter(a => tags.indexOf(a) < 0));
+    return '<div style="display:flex;flex-direction:column;gap:8px;border-top:1px dashed var(--dash);padding-top:10px">' +
+      '<div class="hrow" style="font-size:12px;color:var(--sub)"><span>タグ(' + fxTagMax + '個まで)</span>' + (tags.length ? '<button type="button" class="link r" data-a="tq.tedit">' + (tq.tedit ? "完了" : "候補を削除") + "</button>" : "") + "</div>" +
+      (list.length ? '<div class="chips">' + list.map(a => tq.tedit ? '<button type="button" class="chip" data-a="tq.tdel" data-v="' + f(a) + '" aria-label="' + f(a) + 'を候補から外す">' + f(a) + " ×</button>" :
+        '<button type="button" class="chip soft" data-a="tq.tag" data-id="' + id + '" data-v="' + f(a) + '"' + X(sel.indexOf(a) >= 0) + (full && sel.indexOf(a) < 0 ? ' disabled style="opacity:.45"' : "") + ">" + f(a) + "</button>").join("") + "</div>" : "") +
+      '<div class="inrow"><input class="in" type="text" autocomplete="off" enterkeyhint="done" placeholder="新しいタグ" aria-label="新しいタグ" value="' + f(tq.tdraft) +
+      '" data-in="tq.tin" data-enter="tq.tadd" style="height:44px;font-size:16px"><button type="button" class="nowbtn" style="height:44px;width:64px" data-a="tq.tadd">追加</button></div></div>'
+  };
+  U.tagq = () => {
+    const all = _().trades.filter(t => !t.method).sort((a, c) => {
+        const x = a.close ? a.close.at : a.entryAt, y = c.close ? c.close.at : c.entryAt;
+        return x < y ? 1 : x > y ? -1 : 0
+      }), methods = Zt(), tags = tqTags();
+    let h = pt("手法付け", { big: !0 }) + '<main class="body">' + mt5Take();
+    h += '<div class="card" style="gap:10px"><div class="hrow"><b style="font-size:14px">手法</b>' + (methods.length ? '<button type="button" class="link r" data-a="tq.edit">' + (tq.edit ? "完了" : "削除する") + "</button>" : "") + "</div>" +
+      (tq.edit ? '<div class="chips">' + methods.map(a => '<button type="button" class="chip" data-a="tq.del" data-v="' + f(a.id) + '" aria-label="' + f(a.name) + 'を候補から外す">' + f(a.name) + " ×</button>").join("") + "</div>" : "") +
+      '<div class="inrow"><input class="in" type="text" autocomplete="off" enterkeyhint="done" placeholder="新しい手法(例: 押し目買い)" aria-label="新しい手法" value="' + f(tq.draft) +
+      '" data-in="tq.in" data-enter="tq.add" style="height:44px;font-size:16px"><button type="button" class="nowbtn" style="height:44px;width:64px" data-a="tq.add">追加</button></div></div>';
+    if (!all.length) _().trades.length || (h += '<div class="card" style="font-size:15px;line-height:1.7">まだ取引がありません。上のボタンから約定スクショを取り込んでください。</div>');
+    else {
+      h += '<div class="glab"><h2>手法なし</h2><span class="r num">' + all.length + "件</span></div>";
+      all.slice(0, tq.more).forEach(t => {
+        const c = t.status === "closed", open = tq.open === t.id, sel = t.ftags || [];
+        h += '<div class="card tight tqc" data-k="' + f(t.id) + '">' + mt5Row(t.side, t.pair, t.lot, f(t.entry) + " ・ " + Dt(t.entryAt), c ? f(t.close.price) + " ・ " + Dt(t.close.at) : "", c ? t.yen : null) +
+          (t.legs ? '<div class="hrow" style="gap:6px;font-size:12px;color:var(--sub);flex-wrap:wrap"><span class="tagc o">ナンピン ' + t.legs.length + '回</span><span class="num">' + t.legs.map(l => f(l.entry)).join(" → ") + "</span></div>" : "") +
+          (methods.length ? '<div class="chips" role="group" aria-label="手法を選ぶ">' + methods.map(a => '<button type="button" class="chip soft" data-a="tq.set" data-v="' + f(a.id) + '" data-id="' + f(t.id) + '">' + f(a.name) + "</button>").join("") + "</div>" :
+            '<span style="font-size:13px;color:var(--muted)">上で手法を追加すると、ここに並びます</span>') +
+          '<div class="hrow" style="gap:6px;align-items:flex-end"><span style="display:flex;flex-wrap:wrap;gap:4px;min-width:0">' + sel.map(a => '<button type="button" class="tagc" data-a="tq.untag" data-id="' + f(t.id) + '" data-v="' + f(a) + '" aria-label="タグ「' + f(a) + '」を外す" style="overflow-wrap:anywhere;white-space:normal;text-align:left;min-height:32px;padding:4px 10px;font-size:13px;color:var(--ink2)">' + f(a) + " ×</button>").join("") + "</span>" +
+          '<button type="button" class="r tqtag" data-a="tq.open" data-v="' + f(t.id) + '" aria-expanded="' + open + '" style="flex:none;min-height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:700;color:var(--sub)">' +
+          (open ? "閉じる" : "＋ タグ付け") + "</button></div>" + (open ? tqPanel(t, tags) : "") + "</div>"
+      });
+      all.length > tq.more && (h += '<button type="button" class="btn ghost" data-a="tq.more">もっと見る(残り' + (all.length - tq.more) + "件)</button>")
+    }
+    const u = tq.undo;
+    return h += "</main>", h + st(u ? '<div class="hrow" role="status" style="font-size:14px"><span style="min-width:0;overflow-wrap:anywhere">「' + f(u.name) + '」で記録しました</span><button type="button" class="link r" style="flex:none" data-a="tq.undo">元に戻す</button></div>' : "", { tab: "tagq" })
+  };
+  const tqHits = t => { t.hits = at().filter(r => At(r, t) === !0) };
+  m["tq.set"] = (id, el) => {
+    const t = jt(el.getAttribute("data-id"));
+    /* 続けて2回押しても、次の取引に同じ指が当たらないように少し待つ */
+    if (!t || Date.now() - (tq.at || 0) < 350) return;
+    tq.at = Date.now(), t.method = id, tpAuto(t), tqHits(t), tq.undo = { id: t.id, name: Lt(id) }, tq.open = "", tq.tdraft = "", C(), b()
+  };
+  m["tg.tp"] = id => {
+    const g = F().tags.filter(a => a.id === id)[0];
+    if (!g) return;
+    g.tp = !g.tp;
+    const n = g.tp ? T.real.trades.filter(t => t.method === id).filter(tpAuto).length : 0;
+    C(), b(), V(g.tp ? (n ? "プラスの取引" + n + "件のTPに決済価格を入れました" : "オンにしました") : "オフにしました(入れたTPはそのままです)")
+  };
+  m["tq.undo"] = () => {
+    const t = tq.undo && jt(tq.undo.id);
+    t && (t.tpAuto && (t.tp = "", delete t.tpAuto), t.method = "", tqHits(t), C()), tq.undo = null, b()
+  };
+  J["tq.in"] = v => { tq.draft = v };
+  m["tq.add"] = () => {
+    const name = tq.draft.trim(), s = F();
+    if (!name) return;
+    const old = s.tags.filter(a => a.name === name)[0];
+    old ? old.on = !0 : s.tags.push({ id: "t" + ps(), name: name, on: !0 });
+    tq.draft = "", C(), document.activeElement && document.activeElement.blur(), b()
+  };
+  m["tq.edit"] = () => { tq.edit = !tq.edit, b() };
+  /* 候補から外すだけで、過去の取引の手法名は残る */
+  m["tq.del"] = id => {
+    const a = F().tags.filter(x => x.id === id)[0];
+    a && (a.on = !1), C(), Zt().length || (tq.edit = !1), b()
+  };
+  m["tq.open"] = id => { tq.open = tq.open === id ? "" : id, tq.tdraft = "", tq.tedit = !1, b() };
+  m["tq.tag"] = (tag, el) => {
+    const t = jt(el.getAttribute("data-id"));
+    if (!t) return;
+    t.ftags = (t.ftags || []).slice(), fxTagToggle(t.ftags, tag), tqHits(t), C(), b()
+  };
+  J["tq.tin"] = v => { tq.tdraft = v };
+  m["tq.tadd"] = () => {
+    const tag = fxTagClean(tq.tdraft), s = F(), t = jt(tq.open);
+    if (!tag || !t) return;
+    s.tagList = s.tagList || [], s.tagList.indexOf(tag) < 0 && s.tagList.push(tag), s.tagHidden = (s.tagHidden || []).filter(a => a !== tag);
+    t.ftags = (t.ftags || []).slice(), t.ftags.indexOf(tag) < 0 && t.ftags.length < fxTagMax && t.ftags.push(tag), tqHits(t);
+    tq.tdraft = "", C(), document.activeElement && document.activeElement.blur(), b()
+  };
+  m["tq.untag"] = (tag, el) => {
+    const t = jt(el.getAttribute("data-id"));
+    if (!t) return;
+    t.ftags = (t.ftags || []).filter(a => a !== tag), tqHits(t), C(), b()
+  };
+  m["tq.tedit"] = () => { tq.tedit = !tq.tedit, b() };
+  m["tq.tdel"] = tag => {
+    const s = F();
+    s.tagList = (s.tagList || []).filter(a => a !== tag), s.tagHidden = (s.tagHidden || []).concat([tag]), C(), tqTags().length || (tq.tedit = !1), b()
+  };
+  m["tq.more"] = () => { tq.more += 20, b() };
+
+  /* ---- ホーム最上部の口座残高 ---- */
+  const balCard = () => {
+    const bl = fxBal();
+    return bl
+      ? '<button type="button" class="card lv1" data-a="go" data-v="settings" style="gap:4px;align-items:flex-start;text-align:left" aria-label="口座残高(設定で変えられます)"><span style="font-size:13px;color:var(--sub)">口座残高</span><b class="num" style="font-size:32px;font-weight:800;line-height:1.2">' + fxYen(bl.cur) + '</b><span class="num" style="font-size:12px;color:var(--sub)">' + f(Dt(bl.at)) + "に入力した " + fxYen(bl.base) + " ＋ その後の損益 " + zt(bl.add) + "</span></button>"
+      : '<button type="button" class="card" data-a="go" data-v="settings" style="gap:4px;align-items:flex-start;text-align:left"><span style="font-size:13px;color:var(--sub)">口座残高</span><b style="font-size:20px">未設定</b><span style="font-size:12px;color:var(--sub)">設定で今の残高を入れると、ここに出て、決済のたびに自動で増減します</span></button>'
+  };
+  U.check = U.close = U.skip = U.review = () => U.tagq({});
+
   let Ws = /android/i.test(navigator.userAgent) ? "android" : "ios";
   U.install = () => {
       let t =
@@ -5103,13 +5458,13 @@ const introHero = {"home":"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4g
       Ws = t, b()
     }, m["in.go"] = () => {
       const t = T.prefs.installSeen;
-      T.prefs.installSeen = !0, C(), t ? ks() : (E.stack = [], tt("check", {}, {
+      T.prefs.installSeen = !0, C(), t ? ks() : (E.stack = [], tt("tagq", {}, {
         replace: !0
       }))
     },
     function() {
       if (ws = document.getElementById("app"), T.prefs.onboarded ? E.cur = {
-          name: "check",
+          name: "tagq",
           p: {}
         } : E.cur = {
           name: "intro",
